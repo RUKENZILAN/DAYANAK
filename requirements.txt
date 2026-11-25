@@ -1,0 +1,16 @@
+# DAYANAK - Gerekli Python paketleri
+# Python 3.10 veya üstü gerekir (kodda "str | None" türü yazımı kullanılıyor).
+# Kurulum:  pip install -r requirements.txt
+
+# Web arayüzü (app.py) - st.rerun ve st.cache_resource için 1.30+ yeterli
+streamlit>=1.30,<2
+
+# Kaynak sayfalarını ayrıştırma (kaynak_adaptorleri.py - AFAD/Kandilli/MGM tarama)
+beautifulsoup4>=4.12,<5
+
+# Yalnızca DOGRULAYICI_SAGLAYICI=claude seçilirse gerekir (verifier.py).
+# Ollama ile çalışıyorsanız bu satır kullanılmaz, ama kurulu olması zarar vermez.
+anthropic>=0.40
+
+# Not: Ollama için ek paket gerekmez; istekler standart kütüphane (urllib) ile atılıyor.
+# Testler için ek paket gerekmez: python -m unittest discover -p "test_*.py"

@@ -1,0 +1,2682 @@
+[
+  {
+    "id": "K008",
+    "kurum": "Boğaziçi Üniversitesi KRDAE BDTİM",
+    "baslik": "Kandilli deprem kaydı · OSMANCIK-ANDIRIN (KAHRAMANMARAS)",
+    "tarih": "2026-10-24",
+    "sisteme_alinma": "2026-10-24T21:16:38",
+    "url": "http://www.koeri.boun.edu.tr/scripts/lst9.asp#dayanak-event-7f2a5ef7619a9280942e",
+    "metin": "Kandilli sütunları: Tarih Saat Enlem(N) Boylam(E) Derinlik(km) MD ML Mw Yer Çözüm Niteliği\n2026.10.24 08:58:30  37.7128   36.3023       18.7      -.-  1.6  -.-   OSMANCIK-ANDIRIN (KAHRAMANMARAS)                  İlksel",
+    "veri": {
+      "kayit_turu": "gerceklesen_deprem",
+      "olay_zamani": "2026.10.24 08:58:30",
+      "saat_dilimi": "kaynakta_dogrulanmadi",
+      "enlem": 37.7128,
+      "boylam": 36.3023,
+      "derinlik_km": 18.7,
+      "buyuklukler": {
+        "ML": 1.6
+      },
+      "yer": "OSMANCIK-ANDIRIN (KAHRAMANMARAS)",
+      "cozum_niteligi": "İlksel",
+      "ham_satir": "2026.10.24 08:58:30  37.7128   36.3023       18.7      -.-  1.6  -.-   OSMANCIK-ANDIRIN (KAHRAMANMARAS)                  İlksel"
+    },
+    "provenans": {
+      "adres": "http://www.koeri.boun.edu.tr/scripts/lst9.asp",
+      "metin_sha256": "35ec209914f1024d9da96a566017c336d076a266773ce10de16ec7d2b7281351",
+      "otomatik_ayristirildi": true
+    },
+    "veri_niteligi": "gercek",
+    "kaynak_incelemesi": {
+      "durum": "onaylandi",
+      "inceleyen": "Editör-1",
+      "zaman": "2026-10-24T21:16:38",
+      "kaynak_url": "http://www.koeri.boun.edu.tr/scripts/lst9.asp#dayanak-event-7f2a5ef7619a9280942e",
+      "metin_sha256": "35ec209914f1024d9da96a566017c336d076a266773ce10de16ec7d2b7281351",
+      "aciklama": "Kaynak/metin insan incelemesiyle havuza kabul edildi; olayın mutlak doğruluğu garantisi değildir."
+    }
+  },
+  {
+    "id": "K009",
+    "kurum": "Boğaziçi Üniversitesi KRDAE BDTİM",
+    "baslik": "Kandilli deprem kaydı · GULUMUSAGI-(MALATYA)",
+    "tarih": "2026-10-24",
+    "sisteme_alinma": "2026-10-24T21:17:08",
+    "url": "http://www.koeri.boun.edu.tr/scripts/lst9.asp#dayanak-event-435e339d247df99770c5",
+    "metin": "Kandilli sütunları: Tarih Saat Enlem(N) Boylam(E) Derinlik(km) MD ML Mw Yer Çözüm Niteliği\n2026.10.24 09:35:51  38.2272   38.5008        5.0      -.-  2.5  -.-   GULUMUSAGI-(MALATYA)                              İlksel",
+    "veri": {
+      "kayit_turu": "gerceklesen_deprem",
+      "olay_zamani": "2026.10.24 09:35:51",
+      "saat_dilimi": "kaynakta_dogrulanmadi",
+      "enlem": 38.2272,
+      "boylam": 38.5008,
+      "derinlik_km": 5.0,
+      "buyuklukler": {
+        "ML": 2.5
+      },
+      "yer": "GULUMUSAGI-(MALATYA)",
+      "cozum_niteligi": "İlksel",
+      "ham_satir": "2026.10.24 09:35:51  38.2272   38.5008        5.0      -.-  2.5  -.-   GULUMUSAGI-(MALATYA)                              İlksel"
+    },
+    "provenans": {
+      "adres": "http://www.koeri.boun.edu.tr/scripts/lst9.asp",
+      "metin_sha256": "4dc343d67da19f42d5fbc1fcc003ced5bd9fe2796f36760c2d85bfd323127ee6",
+      "otomatik_ayristirildi": true
+    },
+    "veri_niteligi": "gercek",
+    "kaynak_incelemesi": {
+      "durum": "onaylandi",
+      "inceleyen": "Editör-1",
+      "zaman": "2026-10-24T21:17:08",
+      "kaynak_url": "http://www.koeri.boun.edu.tr/scripts/lst9.asp#dayanak-event-435e339d247df99770c5",
+      "metin_sha256": "4dc343d67da19f42d5fbc1fcc003ced5bd9fe2796f36760c2d85bfd323127ee6",
+      "aciklama": "Kaynak/metin insan incelemesiyle havuza kabul edildi; olayın mutlak doğruluğu garantisi değildir."
+    }
+  },
+  {
+    "id": "K010",
+    "kurum": "AFAD",
+    "baslik": "Deprem kaydı · Bala (Ankara) · ML 1.4",
+    "tarih": "2026-10-23",
+    "sisteme_alinma": "2026-10-24T21:41:22",
+    "url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597183",
+    "metin": "AFAD tablo sütunları: Tarih(TS) | Enlem | Boylam | Derinlik(Km) | Tip | Büyüklük | Yer\n2026-10-23 13:26:53 | 39.43217 | 33.30983 | 7.0 | ML | 1.4 | Bala (Ankara)",
+    "veri": {
+      "kayit_turu": "gerceklesen_deprem",
+      "olay_zamani": "2026-10-23 13:26:53",
+      "saat_dilimi": "Europe/Istanbul",
+      "enlem": 39.43217,
+      "boylam": 33.30983,
+      "derinlik_km": 7.0,
+      "buyukluk": 1.4,
+      "buyukluk_turu": "ML",
+      "yer": "Bala (Ankara)",
+      "kurum_olay_id": "597183",
+      "ham_satir": "2026-10-23 13:26:53 | 39.43217 | 33.30983 | 7.0 | ML | 1.4 | Bala (Ankara)"
+    },
+    "provenans": {
+      "adres": "https://deprem.afad.gov.tr/sondepremler",
+      "metin_sha256": "c6b420d2be26bc4e786aa4bc2b8c5baafd207495344d4e288e2d88f4ee256c8e",
+      "otomatik_ayristirildi": true
+    },
+    "veri_niteligi": "gercek",
+    "kaynak_incelemesi": {
+      "durum": "onaylandi",
+      "inceleyen": "Editör-1",
+      "zaman": "2026-10-24T21:41:22",
+      "kaynak_url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597183",
+      "metin_sha256": "c6b420d2be26bc4e786aa4bc2b8c5baafd207495344d4e288e2d88f4ee256c8e",
+      "aciklama": "Kaynak/metin insan incelemesiyle havuza kabul edildi; olayın mutlak doğruluğu garantisi değildir."
+    }
+  },
+  {
+    "id": "K011",
+    "kurum": "AFAD",
+    "baslik": "Deprem kaydı · Simav (Kütahya) · ML 1.8",
+    "tarih": "2026-10-23",
+    "sisteme_alinma": "2026-10-26T12:50:29",
+    "url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597185",
+    "metin": "AFAD tablo sütunları: Tarih(TS) | Enlem | Boylam | Derinlik(Km) | Tip | Büyüklük | Yer\n2026-10-23 14:39:18 | 39.209 | 28.95967 | 12.64 | ML | 1.8 | Simav (Kütahya)",
+    "veri": {
+      "kayit_turu": "gerceklesen_deprem",
+      "olay_zamani": "2026-10-23 14:39:18",
+      "saat_dilimi": "Europe/Istanbul",
+      "enlem": 39.209,
+      "boylam": 28.95967,
+      "derinlik_km": 12.64,
+      "buyukluk": 1.8,
+      "buyukluk_turu": "ML",
+      "yer": "Simav (Kütahya)",
+      "kurum_olay_id": "597185",
+      "ham_satir": "2026-10-23 14:39:18 | 39.209 | 28.95967 | 12.64 | ML | 1.8 | Simav (Kütahya)"
+    },
+    "provenans": {
+      "adres": "https://deprem.afad.gov.tr/sondepremler",
+      "metin_sha256": "873504581f295e2ca0aee7f5b8e9ff208533bca23e939262a6a4a20a172207d1",
+      "otomatik_ayristirildi": true
+    },
+    "veri_niteligi": "gercek",
+    "kaynak_incelemesi": {
+      "durum": "onaylandi",
+      "inceleyen": "Editör-1",
+      "zaman": "2026-10-26T09:50:29.244023+00:00",
+      "kaynak_url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597185",
+      "metin_sha256": "873504581f295e2ca0aee7f5b8e9ff208533bca23e939262a6a4a20a172207d1",
+      "aciklama": "Kaynak/metin insan incelemesiyle havuza kabul edildi; olayın mutlak doğruluğu garantisi değildir."
+    }
+  },
+  {
+    "id": "K012",
+    "kurum": "AFAD",
+    "baslik": "Deprem kaydı · Söke (Aydın) · ML 1.0",
+    "tarih": "2026-10-23",
+    "sisteme_alinma": "2026-10-26T12:50:42",
+    "url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597181",
+    "metin": "AFAD tablo sütunları: Tarih(TS) | Enlem | Boylam | Derinlik(Km) | Tip | Büyüklük | Yer\n2026-10-23 13:05:57 | 37.55083 | 27.50767 | 6.99 | ML | 1.0 | Söke (Aydın)",
+    "veri": {
+      "kayit_turu": "gerceklesen_deprem",
+      "olay_zamani": "2026-10-23 13:05:57",
+      "saat_dilimi": "Europe/Istanbul",
+      "enlem": 37.55083,
+      "boylam": 27.50767,
+      "derinlik_km": 6.99,
+      "buyukluk": 1.0,
+      "buyukluk_turu": "ML",
+      "yer": "Söke (Aydın)",
+      "kurum_olay_id": "597181",
+      "ham_satir": "2026-10-23 13:05:57 | 37.55083 | 27.50767 | 6.99 | ML | 1.0 | Söke (Aydın)"
+    },
+    "provenans": {
+      "adres": "https://deprem.afad.gov.tr/sondepremler",
+      "metin_sha256": "27206bacfc561e2903a6348ea35e0748b23b2012c7edda61c6ac80ae29072a34",
+      "otomatik_ayristirildi": true
+    },
+    "veri_niteligi": "gercek",
+    "kaynak_incelemesi": {
+      "durum": "onaylandi",
+      "inceleyen": "Editör-1",
+      "zaman": "2026-10-26T09:50:42.773957+00:00",
+      "kaynak_url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597181",
+      "metin_sha256": "27206bacfc561e2903a6348ea35e0748b23b2012c7edda61c6ac80ae29072a34",
+      "aciklama": "Kaynak/metin insan incelemesiyle havuza kabul edildi; olayın mutlak doğruluğu garantisi değildir."
+    }
+  },
+  {
+    "id": "K013",
+    "kurum": "AFAD",
+    "baslik": "Deprem kaydı · Yatağan (Muğla) · ML 1.2",
+    "tarih": "2026-10-23",
+    "sisteme_alinma": "2026-10-27T14:47:54",
+    "url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597182",
+    "metin": "AFAD tablo sütunları: Tarih(TS) | Enlem | Boylam | Derinlik(Km) | Tip | Büyüklük | Yer\n2026-10-23 13:12:02 | 37.29417 | 27.94367 | 7.0 | ML | 1.2 | Yatağan (Muğla)",
+    "veri": {
+      "kayit_turu": "gerceklesen_deprem",
+      "olay_zamani": "2026-10-23 13:12:02",
+      "saat_dilimi": "Europe/Istanbul",
+      "enlem": 37.29417,
+      "boylam": 27.94367,
+      "derinlik_km": 7.0,
+      "buyukluk": 1.2,
+      "buyukluk_turu": "ML",
+      "yer": "Yatağan (Muğla)",
+      "kurum_olay_id": "597182",
+      "ham_satir": "2026-10-23 13:12:02 | 37.29417 | 27.94367 | 7.0 | ML | 1.2 | Yatağan (Muğla)"
+    },
+    "provenans": {
+      "adres": "https://deprem.afad.gov.tr/sondepremler",
+      "metin_sha256": "c6236152f3efbf55be87b3397c038fb3e02bd70393e182b311c0db487e7a2b3e",
+      "otomatik_ayristirildi": true
+    },
+    "veri_niteligi": "gercek",
+    "kaynak_incelemesi": {
+      "durum": "onaylandi",
+      "inceleyen": "Editör-1",
+      "zaman": "2026-10-27T11:47:54.732674+00:00",
+      "kaynak_url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597182",
+      "metin_sha256": "c6236152f3efbf55be87b3397c038fb3e02bd70393e182b311c0db487e7a2b3e",
+      "aciklama": "Kaynak/metin insan incelemesiyle havuza kabul edildi; olayın mutlak doğruluğu garantisi değildir."
+    }
+  },
+  {
+    "id": "K014",
+    "kurum": "AFAD",
+    "baslik": "Deprem kaydı · Urla (İzmir) · ML 1.0",
+    "tarih": "2026-10-23",
+    "sisteme_alinma": "2026-10-27T14:48:04",
+    "url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597178",
+    "metin": "AFAD tablo sütunları: Tarih(TS) | Enlem | Boylam | Derinlik(Km) | Tip | Büyüklük | Yer\n2026-10-23 11:35:38 | 38.38883 | 26.68333 | 10.1 | ML | 1.0 | Urla (İzmir)",
+    "veri": {
+      "kayit_turu": "gerceklesen_deprem",
+      "olay_zamani": "2026-10-23 11:35:38",
+      "saat_dilimi": "Europe/Istanbul",
+      "enlem": 38.38883,
+      "boylam": 26.68333,
+      "derinlik_km": 10.1,
+      "buyukluk": 1.0,
+      "buyukluk_turu": "ML",
+      "yer": "Urla (İzmir)",
+      "kurum_olay_id": "597178",
+      "ham_satir": "2026-10-23 11:35:38 | 38.38883 | 26.68333 | 10.1 | ML | 1.0 | Urla (İzmir)"
+    },
+    "provenans": {
+      "adres": "https://deprem.afad.gov.tr/sondepremler",
+      "metin_sha256": "b2d0b98a24dd4ef900f43b89057231e48b98ad40c5d5920447895220a4777175",
+      "otomatik_ayristirildi": true
+    },
+    "veri_niteligi": "gercek",
+    "kaynak_incelemesi": {
+      "durum": "onaylandi",
+      "inceleyen": "Editör-1",
+      "zaman": "2026-10-27T11:48:04.497970+00:00",
+      "kaynak_url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597178",
+      "metin_sha256": "b2d0b98a24dd4ef900f43b89057231e48b98ad40c5d5920447895220a4777175",
+      "aciklama": "Kaynak/metin insan incelemesiyle havuza kabul edildi; olayın mutlak doğruluğu garantisi değildir."
+    }
+  },
+  {
+    "id": "K015",
+    "kurum": "AFAD",
+    "baslik": "Deprem kaydı · Beypazarı (Ankara) · ML 2.0",
+    "tarih": "2026-10-23",
+    "sisteme_alinma": "2026-10-27T14:48:22",
+    "url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597163",
+    "metin": "AFAD tablo sütunları: Tarih(TS) | Enlem | Boylam | Derinlik(Km) | Tip | Büyüklük | Yer\n2026-10-23 07:28:05 | 40.17617 | 31.79783 | 6.84 | ML | 2.0 | Beypazarı (Ankara)",
+    "veri": {
+      "kayit_turu": "gerceklesen_deprem",
+      "olay_zamani": "2026-10-23 07:28:05",
+      "saat_dilimi": "Europe/Istanbul",
+      "enlem": 40.17617,
+      "boylam": 31.79783,
+      "derinlik_km": 6.84,
+      "buyukluk": 2.0,
+      "buyukluk_turu": "ML",
+      "yer": "Beypazarı (Ankara)",
+      "kurum_olay_id": "597163",
+      "ham_satir": "2026-10-23 07:28:05 | 40.17617 | 31.79783 | 6.84 | ML | 2.0 | Beypazarı (Ankara)"
+    },
+    "provenans": {
+      "adres": "https://deprem.afad.gov.tr/sondepremler",
+      "metin_sha256": "03b716b74c1b832ddc8b00b40f3245eed7593278402a9c4a008243ea21f73917",
+      "otomatik_ayristirildi": true
+    },
+    "veri_niteligi": "gercek",
+    "kaynak_incelemesi": {
+      "durum": "onaylandi",
+      "inceleyen": "Editör-1",
+      "zaman": "2026-10-27T11:48:22.630206+00:00",
+      "kaynak_url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597163",
+      "metin_sha256": "03b716b74c1b832ddc8b00b40f3245eed7593278402a9c4a008243ea21f73917",
+      "aciklama": "Kaynak/metin insan incelemesiyle havuza kabul edildi; olayın mutlak doğruluğu garantisi değildir."
+    }
+  },
+  {
+    "id": "K016",
+    "kurum": "AFAD",
+    "baslik": "Deprem kaydı · Araban (Gaziantep) · ML 1.8",
+    "tarih": "2026-10-27",
+    "sisteme_alinma": "2026-10-27T14:48:46",
+    "url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597525",
+    "metin": "AFAD tablo sütunları: Tarih(TS) | Enlem | Boylam | Derinlik(Km) | Tip | Büyüklük | Yer\n2026-10-27 12:07:35 | 37.38767 | 37.8005 | 7.0 | ML | 1.8 | Araban (Gaziantep)",
+    "veri": {
+      "kayit_turu": "gerceklesen_deprem",
+      "olay_zamani": "2026-10-27 12:07:35",
+      "saat_dilimi": "Europe/Istanbul",
+      "enlem": 37.38767,
+      "boylam": 37.8005,
+      "derinlik_km": 7.0,
+      "buyukluk": 1.8,
+      "buyukluk_turu": "ML",
+      "yer": "Araban (Gaziantep)",
+      "kurum_olay_id": "597525",
+      "ham_satir": "2026-10-27 12:07:35 | 37.38767 | 37.8005 | 7.0 | ML | 1.8 | Araban (Gaziantep)"
+    },
+    "provenans": {
+      "adres": "https://deprem.afad.gov.tr/sondepremler",
+      "metin_sha256": "342207d8dadd193613023d8537e6ce47d24c80dc4dcdd82427d19bc98c35a285",
+      "otomatik_ayristirildi": true
+    },
+    "veri_niteligi": "gercek",
+    "kaynak_incelemesi": {
+      "durum": "onaylandi",
+      "inceleyen": "Editör-1",
+      "zaman": "2026-10-27T11:48:46.929882+00:00",
+      "kaynak_url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597525",
+      "metin_sha256": "342207d8dadd193613023d8537e6ce47d24c80dc4dcdd82427d19bc98c35a285",
+      "aciklama": "Kaynak/metin insan incelemesiyle havuza kabul edildi; olayın mutlak doğruluğu garantisi değildir."
+    }
+  },
+  {
+    "id": "K017",
+    "kurum": "AFAD",
+    "baslik": "Deprem kaydı · Yeşilyurt (Malatya) · ML 1.0",
+    "tarih": "2026-10-23",
+    "sisteme_alinma": "2026-10-27T14:48:58",
+    "url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597180",
+    "metin": "AFAD tablo sütunları: Tarih(TS) | Enlem | Boylam | Derinlik(Km) | Tip | Büyüklük | Yer\n2026-10-23 12:40:20 | 38.274 | 38.14267 | 7.0 | ML | 1.0 | Yeşilyurt (Malatya)",
+    "veri": {
+      "kayit_turu": "gerceklesen_deprem",
+      "olay_zamani": "2026-10-23 12:40:20",
+      "saat_dilimi": "Europe/Istanbul",
+      "enlem": 38.274,
+      "boylam": 38.14267,
+      "derinlik_km": 7.0,
+      "buyukluk": 1.0,
+      "buyukluk_turu": "ML",
+      "yer": "Yeşilyurt (Malatya)",
+      "kurum_olay_id": "597180",
+      "ham_satir": "2026-10-23 12:40:20 | 38.274 | 38.14267 | 7.0 | ML | 1.0 | Yeşilyurt (Malatya)"
+    },
+    "provenans": {
+      "adres": "https://deprem.afad.gov.tr/sondepremler",
+      "metin_sha256": "97903d63e8514cddb9f4f2ad0a2e98f1ba3882a9b2ceeee4a3ca857acf6d2c3d",
+      "otomatik_ayristirildi": true
+    },
+    "veri_niteligi": "gercek",
+    "kaynak_incelemesi": {
+      "durum": "onaylandi",
+      "inceleyen": "Editör-1",
+      "zaman": "2026-10-27T11:48:58.406449+00:00",
+      "kaynak_url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597180",
+      "metin_sha256": "97903d63e8514cddb9f4f2ad0a2e98f1ba3882a9b2ceeee4a3ca857acf6d2c3d",
+      "aciklama": "Kaynak/metin insan incelemesiyle havuza kabul edildi; olayın mutlak doğruluğu garantisi değildir."
+    }
+  },
+  {
+    "id": "K018",
+    "kurum": "Boğaziçi Üniversitesi KRDAE BDTİM",
+    "baslik": "Kandilli deprem kaydı · MANDIRA-SINDIRGI (BALIKESIR)",
+    "tarih": "2026-10-23",
+    "sisteme_alinma": "2026-10-27T14:49:13",
+    "url": "http://www.koeri.boun.edu.tr/scripts/lst9.asp#dayanak-event-c5a825f067986466514d",
+    "metin": "Kandilli sütunları: Tarih Saat Enlem(N) Boylam(E) Derinlik(km) MD ML Mw Yer Çözüm Niteliği\n2026.10.23 04:14:27  39.2217   28.1487        8.2      -.-  1.5  -.-   MANDIRA-SINDIRGI (BALIKESIR)                      İlksel",
+    "veri": {
+      "kayit_turu": "gerceklesen_deprem",
+      "olay_zamani": "2026.10.23 04:14:27",
+      "saat_dilimi": "kaynakta_dogrulanmadi",
+      "enlem": 39.2217,
+      "boylam": 28.1487,
+      "derinlik_km": 8.2,
+      "buyuklukler": {
+        "ML": 1.5
+      },
+      "yer": "MANDIRA-SINDIRGI (BALIKESIR)",
+      "cozum_niteligi": "İlksel",
+      "ham_satir": "2026.10.23 04:14:27  39.2217   28.1487        8.2      -.-  1.5  -.-   MANDIRA-SINDIRGI (BALIKESIR)                      İlksel"
+    },
+    "provenans": {
+      "adres": "http://www.koeri.boun.edu.tr/scripts/lst9.asp",
+      "metin_sha256": "476fb34bad4a1da43bfc23a33971740022bc129d833f34b864c2e7cad30e0833",
+      "otomatik_ayristirildi": true
+    },
+    "veri_niteligi": "gercek",
+    "kaynak_incelemesi": {
+      "durum": "onaylandi",
+      "inceleyen": "Editör-1",
+      "zaman": "2026-10-27T11:49:13.975624+00:00",
+      "kaynak_url": "http://www.koeri.boun.edu.tr/scripts/lst9.asp#dayanak-event-c5a825f067986466514d",
+      "metin_sha256": "476fb34bad4a1da43bfc23a33971740022bc129d833f34b864c2e7cad30e0833",
+      "aciklama": "Kaynak/metin insan incelemesiyle havuza kabul edildi; olayın mutlak doğruluğu garantisi değildir."
+    }
+  },
+  {
+    "id": "K019",
+    "kurum": "AFAD",
+    "baslik": "Deprem kaydı · Çubuk (Ankara) · ML 1.4",
+    "tarih": "2026-10-24",
+    "sisteme_alinma": "2026-10-27T14:58:49",
+    "url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597272",
+    "metin": "AFAD tablo sütunları: Tarih(TS) | Enlem | Boylam | Derinlik(Km) | Tip | Büyüklük | Yer\n2026-10-24 12:52:58 | 40.161 | 32.97533 | 7.06 | ML | 1.4 | Çubuk (Ankara)",
+    "veri": {
+      "kayit_turu": "gerceklesen_deprem",
+      "olay_zamani": "2026-10-24 12:52:58",
+      "saat_dilimi": "Europe/Istanbul",
+      "enlem": 40.161,
+      "boylam": 32.97533,
+      "derinlik_km": 7.06,
+      "buyukluk": 1.4,
+      "buyukluk_turu": "ML",
+      "yer": "Çubuk (Ankara)",
+      "kurum_olay_id": "597272",
+      "ham_satir": "2026-10-24 12:52:58 | 40.161 | 32.97533 | 7.06 | ML | 1.4 | Çubuk (Ankara)"
+    },
+    "provenans": {
+      "adres": "https://deprem.afad.gov.tr/sondepremler",
+      "metin_sha256": "91d9bea6ea24c6e878d831fc3c51047fa2332bcd89a67d6b16a1345227a40668",
+      "otomatik_ayristirildi": true
+    },
+    "veri_niteligi": "gercek",
+    "kaynak_incelemesi": {
+      "durum": "onaylandi",
+      "inceleyen": "Editör-1",
+      "zaman": "2026-10-27T11:58:49.876750+00:00",
+      "kaynak_url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597272",
+      "metin_sha256": "91d9bea6ea24c6e878d831fc3c51047fa2332bcd89a67d6b16a1345227a40668",
+      "aciklama": "Kaynak/metin insan incelemesiyle havuza kabul edildi; olayın mutlak doğruluğu garantisi değildir."
+    }
+  },
+  {
+    "id": "K020",
+    "kurum": "Boğaziçi Üniversitesi KRDAE BDTİM",
+    "baslik": "Kandilli deprem kaydı · SINDIRGI (BALIKESIR)",
+    "tarih": "2026-10-23",
+    "sisteme_alinma": "2026-10-27T14:59:03",
+    "url": "http://www.koeri.boun.edu.tr/scripts/lst9.asp#dayanak-event-6ae88550e1bb22be9845",
+    "metin": "Kandilli sütunları: Tarih Saat Enlem(N) Boylam(E) Derinlik(km) MD ML Mw Yer Çözüm Niteliği\n2026.10.23 01:57:37  39.2408   28.1912       15.4      -.-  2.1  -.-   SINDIRGI (BALIKESIR)                              İlksel",
+    "veri": {
+      "kayit_turu": "gerceklesen_deprem",
+      "olay_zamani": "2026.10.23 01:57:37",
+      "saat_dilimi": "kaynakta_dogrulanmadi",
+      "enlem": 39.2408,
+      "boylam": 28.1912,
+      "derinlik_km": 15.4,
+      "buyuklukler": {
+        "ML": 2.1
+      },
+      "yer": "SINDIRGI (BALIKESIR)",
+      "cozum_niteligi": "İlksel",
+      "ham_satir": "2026.10.23 01:57:37  39.2408   28.1912       15.4      -.-  2.1  -.-   SINDIRGI (BALIKESIR)                              İlksel"
+    },
+    "provenans": {
+      "adres": "http://www.koeri.boun.edu.tr/scripts/lst9.asp",
+      "metin_sha256": "b5ac9e6a1f9381e5c37b55d725a1e469a02f2bb801f7f9d4728f425c9e790ca6",
+      "otomatik_ayristirildi": true
+    },
+    "veri_niteligi": "gercek",
+    "kaynak_incelemesi": {
+      "durum": "onaylandi",
+      "inceleyen": "Editör-1",
+      "zaman": "2026-10-27T11:59:03.444849+00:00",
+      "kaynak_url": "http://www.koeri.boun.edu.tr/scripts/lst9.asp#dayanak-event-6ae88550e1bb22be9845",
+      "metin_sha256": "b5ac9e6a1f9381e5c37b55d725a1e469a02f2bb801f7f9d4728f425c9e790ca6",
+      "aciklama": "Kaynak/metin insan incelemesiyle havuza kabul edildi; olayın mutlak doğruluğu garantisi değildir."
+    }
+  },
+  {
+    "id": "K021",
+    "kurum": "AFAD",
+    "baslik": "Deprem kaydı · Pervari (Siirt) · ML 2.2",
+    "tarih": "2026-10-27",
+    "sisteme_alinma": "2026-10-27T14:59:20",
+    "url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597513",
+    "metin": "AFAD tablo sütunları: Tarih(TS) | Enlem | Boylam | Derinlik(Km) | Tip | Büyüklük | Yer\n2026-10-27 08:15:45 | 37.97083 | 42.6775 | 7.0 | ML | 2.2 | Pervari (Siirt)",
+    "veri": {
+      "kayit_turu": "gerceklesen_deprem",
+      "olay_zamani": "2026-10-27 08:15:45",
+      "saat_dilimi": "Europe/Istanbul",
+      "enlem": 37.97083,
+      "boylam": 42.6775,
+      "derinlik_km": 7.0,
+      "buyukluk": 2.2,
+      "buyukluk_turu": "ML",
+      "yer": "Pervari (Siirt)",
+      "kurum_olay_id": "597513",
+      "ham_satir": "2026-10-27 08:15:45 | 37.97083 | 42.6775 | 7.0 | ML | 2.2 | Pervari (Siirt)"
+    },
+    "provenans": {
+      "adres": "https://deprem.afad.gov.tr/sondepremler",
+      "metin_sha256": "91b66fa43f66e69d28f7e5d686760dcff4d7029891f5272cc53ec4a9a510be8b",
+      "otomatik_ayristirildi": true
+    },
+    "veri_niteligi": "gercek",
+    "kaynak_incelemesi": {
+      "durum": "onaylandi",
+      "inceleyen": "Editör-1",
+      "zaman": "2026-10-27T11:59:20.619216+00:00",
+      "kaynak_url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597513",
+      "metin_sha256": "91b66fa43f66e69d28f7e5d686760dcff4d7029891f5272cc53ec4a9a510be8b",
+      "aciklama": "Kaynak/metin insan incelemesiyle havuza kabul edildi; olayın mutlak doğruluğu garantisi değildir."
+    }
+  },
+  {
+    "id": "K022",
+    "kurum": "AFAD",
+    "baslik": "Deprem kaydı · Ayn el-Arab, Halep (Suriye) - [27.02 km] Akçakale (Şanlıurfa) · ML 1.8",
+    "tarih": "2026-10-24",
+    "sisteme_alinma": "2026-10-27T14:59:41",
+    "url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597285",
+    "metin": "AFAD tablo sütunları: Tarih(TS) | Enlem | Boylam | Derinlik(Km) | Tip | Büyüklük | Yer\n2026-10-24 17:00:08 | 36.51583 | 38.5765 | 5.54 | ML | 1.8 | Ayn el-Arab, Halep (Suriye) - [27.02 km] Akçakale (Şanlıurfa)",
+    "veri": {
+      "kayit_turu": "gerceklesen_deprem",
+      "olay_zamani": "2026-10-24 17:00:08",
+      "saat_dilimi": "Europe/Istanbul",
+      "enlem": 36.51583,
+      "boylam": 38.5765,
+      "derinlik_km": 5.54,
+      "buyukluk": 1.8,
+      "buyukluk_turu": "ML",
+      "yer": "Ayn el-Arab, Halep (Suriye) - [27.02 km] Akçakale (Şanlıurfa)",
+      "kurum_olay_id": "597285",
+      "ham_satir": "2026-10-24 17:00:08 | 36.51583 | 38.5765 | 5.54 | ML | 1.8 | Ayn el-Arab, Halep (Suriye) - [27.02 km] Akçakale (Şanlıurfa)"
+    },
+    "provenans": {
+      "adres": "https://deprem.afad.gov.tr/sondepremler",
+      "metin_sha256": "18049b44b0c87dda5d0be23b788ddc06b64a901be6c4f4255a388abb469afc13",
+      "otomatik_ayristirildi": true
+    },
+    "veri_niteligi": "gercek",
+    "kaynak_incelemesi": {
+      "durum": "onaylandi",
+      "inceleyen": "Editör-1",
+      "zaman": "2026-10-27T11:59:41.875572+00:00",
+      "kaynak_url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597285",
+      "metin_sha256": "18049b44b0c87dda5d0be23b788ddc06b64a901be6c4f4255a388abb469afc13",
+      "aciklama": "Kaynak/metin insan incelemesiyle havuza kabul edildi; olayın mutlak doğruluğu garantisi değildir."
+    }
+  },
+  {
+    "id": "K023",
+    "kurum": "Boğaziçi Üniversitesi KRDAE BDTİM",
+    "baslik": "Kandilli deprem kaydı · GOKPINAR-(BILECIK)",
+    "tarih": "2026-10-23",
+    "sisteme_alinma": "2026-10-27T15:00:00",
+    "url": "http://www.koeri.boun.edu.tr/scripts/lst9.asp#dayanak-event-15c898b013f3fdcc37eb",
+    "metin": "Kandilli sütunları: Tarih Saat Enlem(N) Boylam(E) Derinlik(km) MD ML Mw Yer Çözüm Niteliği\n2026.10.23 07:11:49  40.2207   29.9242        3.4      -.-  1.9  -.-   GOKPINAR-(BILECIK)                                İlksel",
+    "veri": {
+      "kayit_turu": "gerceklesen_deprem",
+      "olay_zamani": "2026.10.23 07:11:49",
+      "saat_dilimi": "kaynakta_dogrulanmadi",
+      "enlem": 40.2207,
+      "boylam": 29.9242,
+      "derinlik_km": 3.4,
+      "buyuklukler": {
+        "ML": 1.9
+      },
+      "yer": "GOKPINAR-(BILECIK)",
+      "cozum_niteligi": "İlksel",
+      "ham_satir": "2026.10.23 07:11:49  40.2207   29.9242        3.4      -.-  1.9  -.-   GOKPINAR-(BILECIK)                                İlksel"
+    },
+    "provenans": {
+      "adres": "http://www.koeri.boun.edu.tr/scripts/lst9.asp",
+      "metin_sha256": "600d09a4bb6cf29ae61951ff13b3dc405381865055f0664378df10bd2d16d197",
+      "otomatik_ayristirildi": true
+    },
+    "veri_niteligi": "gercek",
+    "kaynak_incelemesi": {
+      "durum": "onaylandi",
+      "inceleyen": "Editör-1",
+      "zaman": "2026-10-27T12:00:00.418735+00:00",
+      "kaynak_url": "http://www.koeri.boun.edu.tr/scripts/lst9.asp#dayanak-event-15c898b013f3fdcc37eb",
+      "metin_sha256": "600d09a4bb6cf29ae61951ff13b3dc405381865055f0664378df10bd2d16d197",
+      "aciklama": "Kaynak/metin insan incelemesiyle havuza kabul edildi; olayın mutlak doğruluğu garantisi değildir."
+    }
+  },
+  {
+    "id": "K024",
+    "kurum": "AFAD",
+    "baslik": "Deprem kaydı · Menteşe (Muğla) · ML 1.8",
+    "tarih": "2026-10-24",
+    "sisteme_alinma": "2026-10-27T15:00:26",
+    "url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597274",
+    "metin": "AFAD tablo sütunları: Tarih(TS) | Enlem | Boylam | Derinlik(Km) | Tip | Büyüklük | Yer\n2026-10-24 14:36:38 | 37.191 | 28.34967 | 12.85 | ML | 1.8 | Menteşe (Muğla)",
+    "veri": {
+      "kayit_turu": "gerceklesen_deprem",
+      "olay_zamani": "2026-10-24 14:36:38",
+      "saat_dilimi": "Europe/Istanbul",
+      "enlem": 37.191,
+      "boylam": 28.34967,
+      "derinlik_km": 12.85,
+      "buyukluk": 1.8,
+      "buyukluk_turu": "ML",
+      "yer": "Menteşe (Muğla)",
+      "kurum_olay_id": "597274",
+      "ham_satir": "2026-10-24 14:36:38 | 37.191 | 28.34967 | 12.85 | ML | 1.8 | Menteşe (Muğla)"
+    },
+    "provenans": {
+      "adres": "https://deprem.afad.gov.tr/sondepremler",
+      "metin_sha256": "1084776856924b8461a6086e227269a59ab0df7b93f3dd85a0c745b46f0ee65d",
+      "otomatik_ayristirildi": true
+    },
+    "veri_niteligi": "gercek",
+    "kaynak_incelemesi": {
+      "durum": "onaylandi",
+      "inceleyen": "Editör-1",
+      "zaman": "2026-10-27T12:00:26.310353+00:00",
+      "kaynak_url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597274",
+      "metin_sha256": "1084776856924b8461a6086e227269a59ab0df7b93f3dd85a0c745b46f0ee65d",
+      "aciklama": "Kaynak/metin insan incelemesiyle havuza kabul edildi; olayın mutlak doğruluğu garantisi değildir."
+    }
+  },
+  {
+    "id": "K025",
+    "kurum": "Boğaziçi Üniversitesi KRDAE BDTİM",
+    "baslik": "Kandilli deprem kaydı · KAGITHANE (ISTANBUL)",
+    "tarih": "2026-10-23",
+    "sisteme_alinma": "2026-10-27T15:00:44",
+    "url": "http://www.koeri.boun.edu.tr/scripts/lst9.asp#dayanak-event-44f6df76df2c1f78c067",
+    "metin": "Kandilli sütunları: Tarih Saat Enlem(N) Boylam(E) Derinlik(km) MD ML Mw Yer Çözüm Niteliği\n2026.10.23 11:52:20  41.1265   28.9577        0.0      -.-  0.8  -.-   KAGITHANE (ISTANBUL)                              İlksel",
+    "veri": {
+      "kayit_turu": "gerceklesen_deprem",
+      "olay_zamani": "2026.10.23 11:52:20",
+      "saat_dilimi": "kaynakta_dogrulanmadi",
+      "enlem": 41.1265,
+      "boylam": 28.9577,
+      "derinlik_km": 0.0,
+      "buyuklukler": {
+        "ML": 0.8
+      },
+      "yer": "KAGITHANE (ISTANBUL)",
+      "cozum_niteligi": "İlksel",
+      "ham_satir": "2026.10.23 11:52:20  41.1265   28.9577        0.0      -.-  0.8  -.-   KAGITHANE (ISTANBUL)                              İlksel"
+    },
+    "provenans": {
+      "adres": "http://www.koeri.boun.edu.tr/scripts/lst9.asp",
+      "metin_sha256": "708fdba1e2db81e7c7c979d00e5ae904922c095e336fa5434c4c4a55aeb70135",
+      "otomatik_ayristirildi": true
+    },
+    "veri_niteligi": "gercek",
+    "kaynak_incelemesi": {
+      "durum": "onaylandi",
+      "inceleyen": "Editör-1",
+      "zaman": "2026-10-27T12:00:44.998269+00:00",
+      "kaynak_url": "http://www.koeri.boun.edu.tr/scripts/lst9.asp#dayanak-event-44f6df76df2c1f78c067",
+      "metin_sha256": "708fdba1e2db81e7c7c979d00e5ae904922c095e336fa5434c4c4a55aeb70135",
+      "aciklama": "Kaynak/metin insan incelemesiyle havuza kabul edildi; olayın mutlak doğruluğu garantisi değildir."
+    }
+  },
+  {
+    "id": "K026",
+    "kurum": "Boğaziçi Üniversitesi KRDAE BDTİM",
+    "baslik": "Kandilli deprem kaydı · MIDILLI ADASI (EGE DENIZI)",
+    "tarih": "2026-10-23",
+    "sisteme_alinma": "2026-10-27T15:01:01",
+    "url": "http://www.koeri.boun.edu.tr/scripts/lst9.asp#dayanak-event-f965710d59fd74cd662d",
+    "metin": "Kandilli sütunları: Tarih Saat Enlem(N) Boylam(E) Derinlik(km) MD ML Mw Yer Çözüm Niteliği\n2026.10.23 05:08:56  39.1738   26.3202        5.3      -.-  1.6  -.-   MIDILLI ADASI (EGE DENIZI)                        İlksel",
+    "veri": {
+      "kayit_turu": "gerceklesen_deprem",
+      "olay_zamani": "2026.10.23 05:08:56",
+      "saat_dilimi": "kaynakta_dogrulanmadi",
+      "enlem": 39.1738,
+      "boylam": 26.3202,
+      "derinlik_km": 5.3,
+      "buyuklukler": {
+        "ML": 1.6
+      },
+      "yer": "MIDILLI ADASI (EGE DENIZI)",
+      "cozum_niteligi": "İlksel",
+      "ham_satir": "2026.10.23 05:08:56  39.1738   26.3202        5.3      -.-  1.6  -.-   MIDILLI ADASI (EGE DENIZI)                        İlksel"
+    },
+    "provenans": {
+      "adres": "http://www.koeri.boun.edu.tr/scripts/lst9.asp",
+      "metin_sha256": "c87f3b29d404759f8a7d801931df2d89dd3389ed93c0323fd5537058288e1242",
+      "otomatik_ayristirildi": true
+    },
+    "veri_niteligi": "gercek",
+    "kaynak_incelemesi": {
+      "durum": "onaylandi",
+      "inceleyen": "Editör-1",
+      "zaman": "2026-10-27T12:01:01.745717+00:00",
+      "kaynak_url": "http://www.koeri.boun.edu.tr/scripts/lst9.asp#dayanak-event-f965710d59fd74cd662d",
+      "metin_sha256": "c87f3b29d404759f8a7d801931df2d89dd3389ed93c0323fd5537058288e1242",
+      "aciklama": "Kaynak/metin insan incelemesiyle havuza kabul edildi; olayın mutlak doğruluğu garantisi değildir."
+    }
+  },
+  {
+    "id": "K027",
+    "kurum": "AFAD",
+    "baslik": "Deprem kaydı · Marmara Denizi - Bandırma Körfezi - [03.19 km] Bandırma (Balıkesir) · ML 1.2",
+    "tarih": "2026-10-23",
+    "sisteme_alinma": "2026-10-27T15:01:39",
+    "url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597161",
+    "metin": "AFAD tablo sütunları: Tarih(TS) | Enlem | Boylam | Derinlik(Km) | Tip | Büyüklük | Yer\n2026-10-23 07:02:55 | 40.404 | 28.045 | 7.16 | ML | 1.2 | Marmara Denizi - Bandırma Körfezi - [03.19 km] Bandırma (Balıkesir)",
+    "veri": {
+      "kayit_turu": "gerceklesen_deprem",
+      "olay_zamani": "2026-10-23 07:02:55",
+      "saat_dilimi": "Europe/Istanbul",
+      "enlem": 40.404,
+      "boylam": 28.045,
+      "derinlik_km": 7.16,
+      "buyukluk": 1.2,
+      "buyukluk_turu": "ML",
+      "yer": "Marmara Denizi - Bandırma Körfezi - [03.19 km] Bandırma (Balıkesir)",
+      "kurum_olay_id": "597161",
+      "ham_satir": "2026-10-23 07:02:55 | 40.404 | 28.045 | 7.16 | ML | 1.2 | Marmara Denizi - Bandırma Körfezi - [03.19 km] Bandırma (Balıkesir)"
+    },
+    "provenans": {
+      "adres": "https://deprem.afad.gov.tr/sondepremler",
+      "metin_sha256": "72c97698f7effb9239619c18d671a22a965b506c81944cf749e6eff1a93d6fa6",
+      "otomatik_ayristirildi": true
+    },
+    "veri_niteligi": "gercek",
+    "kaynak_incelemesi": {
+      "durum": "onaylandi",
+      "inceleyen": "Editör-1",
+      "zaman": "2026-10-27T12:01:39.709152+00:00",
+      "kaynak_url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597161",
+      "metin_sha256": "72c97698f7effb9239619c18d671a22a965b506c81944cf749e6eff1a93d6fa6",
+      "aciklama": "Kaynak/metin insan incelemesiyle havuza kabul edildi; olayın mutlak doğruluğu garantisi değildir."
+    }
+  },
+  {
+    "id": "K028",
+    "kurum": "AFAD",
+    "baslik": "Deprem kaydı · Akdeniz - [155.33 km] Datça (Muğla) · ML 3.6",
+    "tarih": "2026-10-24",
+    "sisteme_alinma": "2026-10-27T15:02:01",
+    "url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597296",
+    "metin": "AFAD tablo sütunları: Tarih(TS) | Enlem | Boylam | Derinlik(Km) | Tip | Büyüklük | Yer\n2026-10-24 20:34:43 | 35.39117 | 26.818 | 12.52 | ML | 3.6 | Akdeniz - [155.33 km] Datça (Muğla)",
+    "veri": {
+      "kayit_turu": "gerceklesen_deprem",
+      "olay_zamani": "2026-10-24 20:34:43",
+      "saat_dilimi": "Europe/Istanbul",
+      "enlem": 35.39117,
+      "boylam": 26.818,
+      "derinlik_km": 12.52,
+      "buyukluk": 3.6,
+      "buyukluk_turu": "ML",
+      "yer": "Akdeniz - [155.33 km] Datça (Muğla)",
+      "kurum_olay_id": "597296",
+      "ham_satir": "2026-10-24 20:34:43 | 35.39117 | 26.818 | 12.52 | ML | 3.6 | Akdeniz - [155.33 km] Datça (Muğla)"
+    },
+    "provenans": {
+      "adres": "https://deprem.afad.gov.tr/sondepremler",
+      "metin_sha256": "a01952dec6702c2f562d56986fb418e80a28dcc7cdfc94801915963e8647b268",
+      "otomatik_ayristirildi": true
+    },
+    "veri_niteligi": "gercek",
+    "kaynak_incelemesi": {
+      "durum": "onaylandi",
+      "inceleyen": "Editör-1",
+      "zaman": "2026-10-27T12:02:01.198570+00:00",
+      "kaynak_url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597296",
+      "metin_sha256": "a01952dec6702c2f562d56986fb418e80a28dcc7cdfc94801915963e8647b268",
+      "aciklama": "Kaynak/metin insan incelemesiyle havuza kabul edildi; olayın mutlak doğruluğu garantisi değildir."
+    }
+  },
+  {
+    "id": "K029",
+    "kurum": "AFAD",
+    "baslik": "Deprem kaydı · Buharkent (Aydın) · ML 0.8",
+    "tarih": "2026-10-23",
+    "sisteme_alinma": "2026-10-27T15:02:14",
+    "url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597157",
+    "metin": "AFAD tablo sütunları: Tarih(TS) | Enlem | Boylam | Derinlik(Km) | Tip | Büyüklük | Yer\n2026-10-23 05:28:16 | 37.93867 | 28.82567 | 7.01 | ML | 0.8 | Buharkent (Aydın)",
+    "veri": {
+      "kayit_turu": "gerceklesen_deprem",
+      "olay_zamani": "2026-10-23 05:28:16",
+      "saat_dilimi": "Europe/Istanbul",
+      "enlem": 37.93867,
+      "boylam": 28.82567,
+      "derinlik_km": 7.01,
+      "buyukluk": 0.8,
+      "buyukluk_turu": "ML",
+      "yer": "Buharkent (Aydın)",
+      "kurum_olay_id": "597157",
+      "ham_satir": "2026-10-23 05:28:16 | 37.93867 | 28.82567 | 7.01 | ML | 0.8 | Buharkent (Aydın)"
+    },
+    "provenans": {
+      "adres": "https://deprem.afad.gov.tr/sondepremler",
+      "metin_sha256": "34adfea2f047ef114bc5f1c19b877a8983d768b1d50bc144c4752bde92f9ce88",
+      "otomatik_ayristirildi": true
+    },
+    "veri_niteligi": "gercek",
+    "kaynak_incelemesi": {
+      "durum": "onaylandi",
+      "inceleyen": "Editör-1",
+      "zaman": "2026-10-27T12:02:14.274989+00:00",
+      "kaynak_url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597157",
+      "metin_sha256": "34adfea2f047ef114bc5f1c19b877a8983d768b1d50bc144c4752bde92f9ce88",
+      "aciklama": "Kaynak/metin insan incelemesiyle havuza kabul edildi; olayın mutlak doğruluğu garantisi değildir."
+    }
+  },
+  {
+    "id": "K030",
+    "kurum": "Boğaziçi Üniversitesi KRDAE BDTİM",
+    "baslik": "Kandilli deprem kaydı · TESVIKIYE-CINARCIK (YALOVA)",
+    "tarih": "2026-10-27",
+    "sisteme_alinma": "2026-10-27T15:03:18",
+    "url": "http://www.koeri.boun.edu.tr/scripts/lst9.asp#dayanak-event-9be87dcb2d566e082347",
+    "metin": "Kandilli sütunları: Tarih Saat Enlem(N) Boylam(E) Derinlik(km) MD ML Mw Yer Çözüm Niteliği\n2026.10.27 04:22:45  40.6297   29.0785        5.0      -.-  0.9  -.-   TESVIKIYE-CINARCIK (YALOVA)                       İlksel",
+    "veri": {
+      "kayit_turu": "gerceklesen_deprem",
+      "olay_zamani": "2026.10.27 04:22:45",
+      "saat_dilimi": "kaynakta_dogrulanmadi",
+      "enlem": 40.6297,
+      "boylam": 29.0785,
+      "derinlik_km": 5.0,
+      "buyuklukler": {
+        "ML": 0.9
+      },
+      "yer": "TESVIKIYE-CINARCIK (YALOVA)",
+      "cozum_niteligi": "İlksel",
+      "ham_satir": "2026.10.27 04:22:45  40.6297   29.0785        5.0      -.-  0.9  -.-   TESVIKIYE-CINARCIK (YALOVA)                       İlksel"
+    },
+    "provenans": {
+      "adres": "http://www.koeri.boun.edu.tr/scripts/lst9.asp",
+      "metin_sha256": "07edc1b9a7dedaf715ea9dc2d8dd91bde0427c45d4032be7f2e21c30e1d46ac2",
+      "otomatik_ayristirildi": true
+    },
+    "veri_niteligi": "gercek",
+    "kaynak_incelemesi": {
+      "durum": "onaylandi",
+      "inceleyen": "Editör-1",
+      "zaman": "2026-10-27T12:03:18.847264+00:00",
+      "kaynak_url": "http://www.koeri.boun.edu.tr/scripts/lst9.asp#dayanak-event-9be87dcb2d566e082347",
+      "metin_sha256": "07edc1b9a7dedaf715ea9dc2d8dd91bde0427c45d4032be7f2e21c30e1d46ac2",
+      "aciklama": "Kaynak/metin insan incelemesiyle havuza kabul edildi; olayın mutlak doğruluğu garantisi değildir."
+    }
+  },
+  {
+    "id": "K031",
+    "kurum": "Boğaziçi Üniversitesi KRDAE BDTİM",
+    "baslik": "Kandilli deprem kaydı · YUKARIBURANDERE-PINARBASI (KAYSERI)",
+    "tarih": "2026-10-23",
+    "sisteme_alinma": "2026-10-27T15:03:39",
+    "url": "http://www.koeri.boun.edu.tr/scripts/lst9.asp#dayanak-event-6b55795f05eecc9a8757",
+    "metin": "Kandilli sütunları: Tarih Saat Enlem(N) Boylam(E) Derinlik(km) MD ML Mw Yer Çözüm Niteliği\n2026.10.23 06:42:51  38.7630   36.5288        6.4      -.-  1.6  -.-   YUKARIBURANDERE-PINARBASI (KAYSERI)               İlksel",
+    "veri": {
+      "kayit_turu": "gerceklesen_deprem",
+      "olay_zamani": "2026.10.23 06:42:51",
+      "saat_dilimi": "kaynakta_dogrulanmadi",
+      "enlem": 38.763,
+      "boylam": 36.5288,
+      "derinlik_km": 6.4,
+      "buyuklukler": {
+        "ML": 1.6
+      },
+      "yer": "YUKARIBURANDERE-PINARBASI (KAYSERI)",
+      "cozum_niteligi": "İlksel",
+      "ham_satir": "2026.10.23 06:42:51  38.7630   36.5288        6.4      -.-  1.6  -.-   YUKARIBURANDERE-PINARBASI (KAYSERI)               İlksel"
+    },
+    "provenans": {
+      "adres": "http://www.koeri.boun.edu.tr/scripts/lst9.asp",
+      "metin_sha256": "c8d77a085ffc1fea767014378652ebfdfec609aab3e1487dba7b1b2d258dc267",
+      "otomatik_ayristirildi": true
+    },
+    "veri_niteligi": "gercek",
+    "kaynak_incelemesi": {
+      "durum": "onaylandi",
+      "inceleyen": "Editör-1",
+      "zaman": "2026-10-27T12:03:39.306487+00:00",
+      "kaynak_url": "http://www.koeri.boun.edu.tr/scripts/lst9.asp#dayanak-event-6b55795f05eecc9a8757",
+      "metin_sha256": "c8d77a085ffc1fea767014378652ebfdfec609aab3e1487dba7b1b2d258dc267",
+      "aciklama": "Kaynak/metin insan incelemesiyle havuza kabul edildi; olayın mutlak doğruluğu garantisi değildir."
+    }
+  },
+  {
+    "id": "K032",
+    "kurum": "AFAD",
+    "baslik": "Deprem kaydı · Merkez (Sivas) · ML 3.2",
+    "tarih": "2026-10-24",
+    "sisteme_alinma": "2026-10-27T15:03:52",
+    "url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597293",
+    "metin": "AFAD tablo sütunları: Tarih(TS) | Enlem | Boylam | Derinlik(Km) | Tip | Büyüklük | Yer\n2026-10-24 20:29:20 | 39.45783 | 36.65217 | 7.0 | ML | 3.2 | Merkez (Sivas)",
+    "veri": {
+      "kayit_turu": "gerceklesen_deprem",
+      "olay_zamani": "2026-10-24 20:29:20",
+      "saat_dilimi": "Europe/Istanbul",
+      "enlem": 39.45783,
+      "boylam": 36.65217,
+      "derinlik_km": 7.0,
+      "buyukluk": 3.2,
+      "buyukluk_turu": "ML",
+      "yer": "Merkez (Sivas)",
+      "kurum_olay_id": "597293",
+      "ham_satir": "2026-10-24 20:29:20 | 39.45783 | 36.65217 | 7.0 | ML | 3.2 | Merkez (Sivas)"
+    },
+    "provenans": {
+      "adres": "https://deprem.afad.gov.tr/sondepremler",
+      "metin_sha256": "9978b893a4de179d48c52b80fbee3a10427b5f4d8aaae208240973eddd01067b",
+      "otomatik_ayristirildi": true
+    },
+    "veri_niteligi": "gercek",
+    "kaynak_incelemesi": {
+      "durum": "onaylandi",
+      "inceleyen": "Editör-1",
+      "zaman": "2026-10-27T12:03:52.076958+00:00",
+      "kaynak_url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597293",
+      "metin_sha256": "9978b893a4de179d48c52b80fbee3a10427b5f4d8aaae208240973eddd01067b",
+      "aciklama": "Kaynak/metin insan incelemesiyle havuza kabul edildi; olayın mutlak doğruluğu garantisi değildir."
+    }
+  },
+  {
+    "id": "K033",
+    "kurum": "AFAD",
+    "baslik": "Deprem kaydı · Bozkır (Konya) · ML 1.2",
+    "tarih": "2026-10-23",
+    "sisteme_alinma": "2026-10-27T15:05:52",
+    "url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597165",
+    "metin": "AFAD tablo sütunları: Tarih(TS) | Enlem | Boylam | Derinlik(Km) | Tip | Büyüklük | Yer\n2026-10-23 07:24:05 | 37.31733 | 32.421 | 6.85 | ML | 1.2 | Bozkır (Konya)",
+    "veri": {
+      "kayit_turu": "gerceklesen_deprem",
+      "olay_zamani": "2026-10-23 07:24:05",
+      "saat_dilimi": "Europe/Istanbul",
+      "enlem": 37.31733,
+      "boylam": 32.421,
+      "derinlik_km": 6.85,
+      "buyukluk": 1.2,
+      "buyukluk_turu": "ML",
+      "yer": "Bozkır (Konya)",
+      "kurum_olay_id": "597165",
+      "ham_satir": "2026-10-23 07:24:05 | 37.31733 | 32.421 | 6.85 | ML | 1.2 | Bozkır (Konya)"
+    },
+    "provenans": {
+      "adres": "https://deprem.afad.gov.tr/sondepremler",
+      "metin_sha256": "0f0d9abccfd89b27696ef9205512316437646820558dd4fc5bf37ac386bd509a",
+      "otomatik_ayristirildi": true
+    },
+    "veri_niteligi": "gercek",
+    "kaynak_incelemesi": {
+      "durum": "onaylandi",
+      "inceleyen": "Editör-1",
+      "zaman": "2026-10-27T12:05:52.135471+00:00",
+      "kaynak_url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597165",
+      "metin_sha256": "0f0d9abccfd89b27696ef9205512316437646820558dd4fc5bf37ac386bd509a",
+      "aciklama": "Kaynak/metin insan incelemesiyle havuza kabul edildi; olayın mutlak doğruluğu garantisi değildir."
+    }
+  },
+  {
+    "id": "K034",
+    "kurum": "AFAD",
+    "baslik": "Deprem kaydı · Merkez (Bayburt) · ML 1.0",
+    "tarih": "2026-10-23",
+    "sisteme_alinma": "2026-10-27T15:06:04",
+    "url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597186",
+    "metin": "AFAD tablo sütunları: Tarih(TS) | Enlem | Boylam | Derinlik(Km) | Tip | Büyüklük | Yer\n2026-10-23 14:41:37 | 40.4055 | 39.88733 | 7.0 | ML | 1.0 | Merkez (Bayburt)",
+    "veri": {
+      "kayit_turu": "gerceklesen_deprem",
+      "olay_zamani": "2026-10-23 14:41:37",
+      "saat_dilimi": "Europe/Istanbul",
+      "enlem": 40.4055,
+      "boylam": 39.88733,
+      "derinlik_km": 7.0,
+      "buyukluk": 1.0,
+      "buyukluk_turu": "ML",
+      "yer": "Merkez (Bayburt)",
+      "kurum_olay_id": "597186",
+      "ham_satir": "2026-10-23 14:41:37 | 40.4055 | 39.88733 | 7.0 | ML | 1.0 | Merkez (Bayburt)"
+    },
+    "provenans": {
+      "adres": "https://deprem.afad.gov.tr/sondepremler",
+      "metin_sha256": "d060d960613ad64868a779938fc0eced1fe7b1f38ccd21a18483406cd00fe5a0",
+      "otomatik_ayristirildi": true
+    },
+    "veri_niteligi": "gercek",
+    "kaynak_incelemesi": {
+      "durum": "onaylandi",
+      "inceleyen": "Editör-1",
+      "zaman": "2026-10-27T12:06:04.553601+00:00",
+      "kaynak_url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597186",
+      "metin_sha256": "d060d960613ad64868a779938fc0eced1fe7b1f38ccd21a18483406cd00fe5a0",
+      "aciklama": "Kaynak/metin insan incelemesiyle havuza kabul edildi; olayın mutlak doğruluğu garantisi değildir."
+    }
+  },
+  {
+    "id": "K035",
+    "kurum": "AFAD",
+    "baslik": "Deprem kaydı · Simele, Duhok (Irak) - [23.46 km] Silopi (Şırnak) · ML 1.6",
+    "tarih": "2026-10-23",
+    "sisteme_alinma": "2026-10-27T15:06:16",
+    "url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597184",
+    "metin": "AFAD tablo sütunları: Tarih(TS) | Enlem | Boylam | Derinlik(Km) | Tip | Büyüklük | Yer\n2026-10-23 14:13:57 | 36.952 | 42.586 | 7.02 | ML | 1.6 | Simele, Duhok (Irak) - [23.46 km] Silopi (Şırnak)",
+    "veri": {
+      "kayit_turu": "gerceklesen_deprem",
+      "olay_zamani": "2026-10-23 14:13:57",
+      "saat_dilimi": "Europe/Istanbul",
+      "enlem": 36.952,
+      "boylam": 42.586,
+      "derinlik_km": 7.02,
+      "buyukluk": 1.6,
+      "buyukluk_turu": "ML",
+      "yer": "Simele, Duhok (Irak) - [23.46 km] Silopi (Şırnak)",
+      "kurum_olay_id": "597184",
+      "ham_satir": "2026-10-23 14:13:57 | 36.952 | 42.586 | 7.02 | ML | 1.6 | Simele, Duhok (Irak) - [23.46 km] Silopi (Şırnak)"
+    },
+    "provenans": {
+      "adres": "https://deprem.afad.gov.tr/sondepremler",
+      "metin_sha256": "d843670dd84056bbc4d23ff1081a993f1fe8af02d4bd96ae0b52b76f2baa22fb",
+      "otomatik_ayristirildi": true
+    },
+    "veri_niteligi": "gercek",
+    "kaynak_incelemesi": {
+      "durum": "onaylandi",
+      "inceleyen": "Editör-1",
+      "zaman": "2026-10-27T12:06:16.873014+00:00",
+      "kaynak_url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597184",
+      "metin_sha256": "d843670dd84056bbc4d23ff1081a993f1fe8af02d4bd96ae0b52b76f2baa22fb",
+      "aciklama": "Kaynak/metin insan incelemesiyle havuza kabul edildi; olayın mutlak doğruluğu garantisi değildir."
+    }
+  },
+  {
+    "id": "K036",
+    "kurum": "AFAD",
+    "baslik": "Deprem kaydı · Simav (Kütahya) · ML 1.4",
+    "tarih": "2026-10-23",
+    "sisteme_alinma": "2026-10-27T15:06:27",
+    "url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597173",
+    "metin": "AFAD tablo sütunları: Tarih(TS) | Enlem | Boylam | Derinlik(Km) | Tip | Büyüklük | Yer\n2026-10-23 10:16:27 | 39.24417 | 28.96617 | 15.09 | ML | 1.4 | Simav (Kütahya)",
+    "veri": {
+      "kayit_turu": "gerceklesen_deprem",
+      "olay_zamani": "2026-10-23 10:16:27",
+      "saat_dilimi": "Europe/Istanbul",
+      "enlem": 39.24417,
+      "boylam": 28.96617,
+      "derinlik_km": 15.09,
+      "buyukluk": 1.4,
+      "buyukluk_turu": "ML",
+      "yer": "Simav (Kütahya)",
+      "kurum_olay_id": "597173",
+      "ham_satir": "2026-10-23 10:16:27 | 39.24417 | 28.96617 | 15.09 | ML | 1.4 | Simav (Kütahya)"
+    },
+    "provenans": {
+      "adres": "https://deprem.afad.gov.tr/sondepremler",
+      "metin_sha256": "c7d3e9b1d80ac7809d02f2020e43e4aa6cc8f21947ef81b719ed2672982dbb14",
+      "otomatik_ayristirildi": true
+    },
+    "veri_niteligi": "gercek",
+    "kaynak_incelemesi": {
+      "durum": "onaylandi",
+      "inceleyen": "Editör-1",
+      "zaman": "2026-10-27T12:06:27.556028+00:00",
+      "kaynak_url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597173",
+      "metin_sha256": "c7d3e9b1d80ac7809d02f2020e43e4aa6cc8f21947ef81b719ed2672982dbb14",
+      "aciklama": "Kaynak/metin insan incelemesiyle havuza kabul edildi; olayın mutlak doğruluğu garantisi değildir."
+    }
+  },
+  {
+    "id": "K037",
+    "kurum": "AFAD",
+    "baslik": "Deprem kaydı · Döşemealtı (Antalya) · ML 1.7",
+    "tarih": "2026-10-23",
+    "sisteme_alinma": "2026-10-27T15:06:36",
+    "url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597171",
+    "metin": "AFAD tablo sütunları: Tarih(TS) | Enlem | Boylam | Derinlik(Km) | Tip | Büyüklük | Yer\n2026-10-23 09:39:50 | 37.10833 | 30.5455 | 7.0 | ML | 1.7 | Döşemealtı (Antalya)",
+    "veri": {
+      "kayit_turu": "gerceklesen_deprem",
+      "olay_zamani": "2026-10-23 09:39:50",
+      "saat_dilimi": "Europe/Istanbul",
+      "enlem": 37.10833,
+      "boylam": 30.5455,
+      "derinlik_km": 7.0,
+      "buyukluk": 1.7,
+      "buyukluk_turu": "ML",
+      "yer": "Döşemealtı (Antalya)",
+      "kurum_olay_id": "597171",
+      "ham_satir": "2026-10-23 09:39:50 | 37.10833 | 30.5455 | 7.0 | ML | 1.7 | Döşemealtı (Antalya)"
+    },
+    "provenans": {
+      "adres": "https://deprem.afad.gov.tr/sondepremler",
+      "metin_sha256": "71e435a3e699fa38e18f19abacf145b1bfe7b2fc4ef14aa2019bebc28b53a75f",
+      "otomatik_ayristirildi": true
+    },
+    "veri_niteligi": "gercek",
+    "kaynak_incelemesi": {
+      "durum": "onaylandi",
+      "inceleyen": "Editör-1",
+      "zaman": "2026-10-27T12:06:36.172221+00:00",
+      "kaynak_url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597171",
+      "metin_sha256": "71e435a3e699fa38e18f19abacf145b1bfe7b2fc4ef14aa2019bebc28b53a75f",
+      "aciklama": "Kaynak/metin insan incelemesiyle havuza kabul edildi; olayın mutlak doğruluğu garantisi değildir."
+    }
+  },
+  {
+    "id": "K038",
+    "kurum": "AFAD",
+    "baslik": "Deprem kaydı · Çelebi (Kırıkkale) · ML 1.0",
+    "tarih": "2026-10-23",
+    "sisteme_alinma": "2026-10-27T15:06:59",
+    "url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597179",
+    "metin": "AFAD tablo sütunları: Tarih(TS) | Enlem | Boylam | Derinlik(Km) | Tip | Büyüklük | Yer\n2026-10-23 11:54:33 | 39.47583 | 33.4945 | 7.0 | ML | 1.0 | Çelebi (Kırıkkale)",
+    "veri": {
+      "kayit_turu": "gerceklesen_deprem",
+      "olay_zamani": "2026-10-23 11:54:33",
+      "saat_dilimi": "Europe/Istanbul",
+      "enlem": 39.47583,
+      "boylam": 33.4945,
+      "derinlik_km": 7.0,
+      "buyukluk": 1.0,
+      "buyukluk_turu": "ML",
+      "yer": "Çelebi (Kırıkkale)",
+      "kurum_olay_id": "597179",
+      "ham_satir": "2026-10-23 11:54:33 | 39.47583 | 33.4945 | 7.0 | ML | 1.0 | Çelebi (Kırıkkale)"
+    },
+    "provenans": {
+      "adres": "https://deprem.afad.gov.tr/sondepremler",
+      "metin_sha256": "5d1cc818d223a50c69c460b3fc331ad09ed7fecafc7638b57b160e45628ad568",
+      "otomatik_ayristirildi": true
+    },
+    "veri_niteligi": "gercek",
+    "kaynak_incelemesi": {
+      "durum": "onaylandi",
+      "inceleyen": "Editör-1",
+      "zaman": "2026-10-27T12:06:59.112219+00:00",
+      "kaynak_url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597179",
+      "metin_sha256": "5d1cc818d223a50c69c460b3fc331ad09ed7fecafc7638b57b160e45628ad568",
+      "aciklama": "Kaynak/metin insan incelemesiyle havuza kabul edildi; olayın mutlak doğruluğu garantisi değildir."
+    }
+  },
+  {
+    "id": "K039",
+    "kurum": "AFAD",
+    "baslik": "Deprem kaydı · Merkez (Kırşehir) · ML 0.7",
+    "tarih": "2026-10-23",
+    "sisteme_alinma": "2026-10-27T15:07:01",
+    "url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597177",
+    "metin": "AFAD tablo sütunları: Tarih(TS) | Enlem | Boylam | Derinlik(Km) | Tip | Büyüklük | Yer\n2026-10-23 11:22:39 | 39.17317 | 34.12633 | 7.0 | ML | 0.7 | Merkez (Kırşehir)",
+    "veri": {
+      "kayit_turu": "gerceklesen_deprem",
+      "olay_zamani": "2026-10-23 11:22:39",
+      "saat_dilimi": "Europe/Istanbul",
+      "enlem": 39.17317,
+      "boylam": 34.12633,
+      "derinlik_km": 7.0,
+      "buyukluk": 0.7,
+      "buyukluk_turu": "ML",
+      "yer": "Merkez (Kırşehir)",
+      "kurum_olay_id": "597177",
+      "ham_satir": "2026-10-23 11:22:39 | 39.17317 | 34.12633 | 7.0 | ML | 0.7 | Merkez (Kırşehir)"
+    },
+    "provenans": {
+      "adres": "https://deprem.afad.gov.tr/sondepremler",
+      "metin_sha256": "934dd8db50558d38a01ee15608c4073238cdc092d4a7f4c7445723ec7583cca5",
+      "otomatik_ayristirildi": true
+    },
+    "veri_niteligi": "gercek",
+    "kaynak_incelemesi": {
+      "durum": "onaylandi",
+      "inceleyen": "Editör-1",
+      "zaman": "2026-10-27T12:07:01.753991+00:00",
+      "kaynak_url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597177",
+      "metin_sha256": "934dd8db50558d38a01ee15608c4073238cdc092d4a7f4c7445723ec7583cca5",
+      "aciklama": "Kaynak/metin insan incelemesiyle havuza kabul edildi; olayın mutlak doğruluğu garantisi değildir."
+    }
+  },
+  {
+    "id": "K040",
+    "kurum": "AFAD",
+    "baslik": "Deprem kaydı · Sındırgı (Balıkesir) · ML 0.8",
+    "tarih": "2026-10-23",
+    "sisteme_alinma": "2026-10-27T15:07:04",
+    "url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597176",
+    "metin": "AFAD tablo sütunları: Tarih(TS) | Enlem | Boylam | Derinlik(Km) | Tip | Büyüklük | Yer\n2026-10-23 11:10:42 | 39.24183 | 28.02083 | 7.0 | ML | 0.8 | Sındırgı (Balıkesir)",
+    "veri": {
+      "kayit_turu": "gerceklesen_deprem",
+      "olay_zamani": "2026-10-23 11:10:42",
+      "saat_dilimi": "Europe/Istanbul",
+      "enlem": 39.24183,
+      "boylam": 28.02083,
+      "derinlik_km": 7.0,
+      "buyukluk": 0.8,
+      "buyukluk_turu": "ML",
+      "yer": "Sındırgı (Balıkesir)",
+      "kurum_olay_id": "597176",
+      "ham_satir": "2026-10-23 11:10:42 | 39.24183 | 28.02083 | 7.0 | ML | 0.8 | Sındırgı (Balıkesir)"
+    },
+    "provenans": {
+      "adres": "https://deprem.afad.gov.tr/sondepremler",
+      "metin_sha256": "349fee83b3523d423b1e0cb213e4075c67afe9cc5e223c587091b2785f040821",
+      "otomatik_ayristirildi": true
+    },
+    "veri_niteligi": "gercek",
+    "kaynak_incelemesi": {
+      "durum": "onaylandi",
+      "inceleyen": "Editör-1",
+      "zaman": "2026-10-27T12:07:04.115079+00:00",
+      "kaynak_url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597176",
+      "metin_sha256": "349fee83b3523d423b1e0cb213e4075c67afe9cc5e223c587091b2785f040821",
+      "aciklama": "Kaynak/metin insan incelemesiyle havuza kabul edildi; olayın mutlak doğruluğu garantisi değildir."
+    }
+  },
+  {
+    "id": "K041",
+    "kurum": "AFAD",
+    "baslik": "Deprem kaydı · Merkez (Kırşehir) · ML 0.8",
+    "tarih": "2026-10-23",
+    "sisteme_alinma": "2026-10-27T15:07:06",
+    "url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597175",
+    "metin": "AFAD tablo sütunları: Tarih(TS) | Enlem | Boylam | Derinlik(Km) | Tip | Büyüklük | Yer\n2026-10-23 11:10:38 | 39.399 | 34.1115 | 7.0 | ML | 0.8 | Merkez (Kırşehir)",
+    "veri": {
+      "kayit_turu": "gerceklesen_deprem",
+      "olay_zamani": "2026-10-23 11:10:38",
+      "saat_dilimi": "Europe/Istanbul",
+      "enlem": 39.399,
+      "boylam": 34.1115,
+      "derinlik_km": 7.0,
+      "buyukluk": 0.8,
+      "buyukluk_turu": "ML",
+      "yer": "Merkez (Kırşehir)",
+      "kurum_olay_id": "597175",
+      "ham_satir": "2026-10-23 11:10:38 | 39.399 | 34.1115 | 7.0 | ML | 0.8 | Merkez (Kırşehir)"
+    },
+    "provenans": {
+      "adres": "https://deprem.afad.gov.tr/sondepremler",
+      "metin_sha256": "f9bd706a51ba5445f2e30a44aa9368a603fb4bd93c8da9100c3387a6bec26328",
+      "otomatik_ayristirildi": true
+    },
+    "veri_niteligi": "gercek",
+    "kaynak_incelemesi": {
+      "durum": "onaylandi",
+      "inceleyen": "Editör-1",
+      "zaman": "2026-10-27T12:07:06.351191+00:00",
+      "kaynak_url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597175",
+      "metin_sha256": "f9bd706a51ba5445f2e30a44aa9368a603fb4bd93c8da9100c3387a6bec26328",
+      "aciklama": "Kaynak/metin insan incelemesiyle havuza kabul edildi; olayın mutlak doğruluğu garantisi değildir."
+    }
+  },
+  {
+    "id": "K042",
+    "kurum": "AFAD",
+    "baslik": "Deprem kaydı · Yahşihan (Kırıkkale) · ML 1.2",
+    "tarih": "2026-10-23",
+    "sisteme_alinma": "2026-10-27T15:07:08",
+    "url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597174",
+    "metin": "AFAD tablo sütunları: Tarih(TS) | Enlem | Boylam | Derinlik(Km) | Tip | Büyüklük | Yer\n2026-10-23 10:31:30 | 39.81983 | 33.43233 | 7.01 | ML | 1.2 | Yahşihan (Kırıkkale)",
+    "veri": {
+      "kayit_turu": "gerceklesen_deprem",
+      "olay_zamani": "2026-10-23 10:31:30",
+      "saat_dilimi": "Europe/Istanbul",
+      "enlem": 39.81983,
+      "boylam": 33.43233,
+      "derinlik_km": 7.01,
+      "buyukluk": 1.2,
+      "buyukluk_turu": "ML",
+      "yer": "Yahşihan (Kırıkkale)",
+      "kurum_olay_id": "597174",
+      "ham_satir": "2026-10-23 10:31:30 | 39.81983 | 33.43233 | 7.01 | ML | 1.2 | Yahşihan (Kırıkkale)"
+    },
+    "provenans": {
+      "adres": "https://deprem.afad.gov.tr/sondepremler",
+      "metin_sha256": "5e04694b3620c391b6b74af2eb0549a04c4bc4743bdf42ab5e60b500f79627de",
+      "otomatik_ayristirildi": true
+    },
+    "veri_niteligi": "gercek",
+    "kaynak_incelemesi": {
+      "durum": "onaylandi",
+      "inceleyen": "Editör-1",
+      "zaman": "2026-10-27T12:07:08.465417+00:00",
+      "kaynak_url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597174",
+      "metin_sha256": "5e04694b3620c391b6b74af2eb0549a04c4bc4743bdf42ab5e60b500f79627de",
+      "aciklama": "Kaynak/metin insan incelemesiyle havuza kabul edildi; olayın mutlak doğruluğu garantisi değildir."
+    }
+  },
+  {
+    "id": "K043",
+    "kurum": "AFAD",
+    "baslik": "Deprem kaydı · Sındırgı (Balıkesir) · ML 2.2",
+    "tarih": "2026-10-23",
+    "sisteme_alinma": "2026-10-27T15:07:10",
+    "url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597172",
+    "metin": "AFAD tablo sütunları: Tarih(TS) | Enlem | Boylam | Derinlik(Km) | Tip | Büyüklük | Yer\n2026-10-23 09:50:11 | 39.21183 | 28.29517 | 11.05 | ML | 2.2 | Sındırgı (Balıkesir)",
+    "veri": {
+      "kayit_turu": "gerceklesen_deprem",
+      "olay_zamani": "2026-10-23 09:50:11",
+      "saat_dilimi": "Europe/Istanbul",
+      "enlem": 39.21183,
+      "boylam": 28.29517,
+      "derinlik_km": 11.05,
+      "buyukluk": 2.2,
+      "buyukluk_turu": "ML",
+      "yer": "Sındırgı (Balıkesir)",
+      "kurum_olay_id": "597172",
+      "ham_satir": "2026-10-23 09:50:11 | 39.21183 | 28.29517 | 11.05 | ML | 2.2 | Sındırgı (Balıkesir)"
+    },
+    "provenans": {
+      "adres": "https://deprem.afad.gov.tr/sondepremler",
+      "metin_sha256": "ffb6ba02f2b53521d261e2e79b0ace6111510160353b804f2c57fb25db384342",
+      "otomatik_ayristirildi": true
+    },
+    "veri_niteligi": "gercek",
+    "kaynak_incelemesi": {
+      "durum": "onaylandi",
+      "inceleyen": "Editör-1",
+      "zaman": "2026-10-27T12:07:10.552570+00:00",
+      "kaynak_url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597172",
+      "metin_sha256": "ffb6ba02f2b53521d261e2e79b0ace6111510160353b804f2c57fb25db384342",
+      "aciklama": "Kaynak/metin insan incelemesiyle havuza kabul edildi; olayın mutlak doğruluğu garantisi değildir."
+    }
+  },
+  {
+    "id": "K044",
+    "kurum": "AFAD",
+    "baslik": "Deprem kaydı · Yatağan (Muğla) · ML 1.8",
+    "tarih": "2026-10-23",
+    "sisteme_alinma": "2026-10-27T15:07:15",
+    "url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597169",
+    "metin": "AFAD tablo sütunları: Tarih(TS) | Enlem | Boylam | Derinlik(Km) | Tip | Büyüklük | Yer\n2026-10-23 09:39:03 | 37.34417 | 28.18333 | 7.02 | ML | 1.8 | Yatağan (Muğla)",
+    "veri": {
+      "kayit_turu": "gerceklesen_deprem",
+      "olay_zamani": "2026-10-23 09:39:03",
+      "saat_dilimi": "Europe/Istanbul",
+      "enlem": 37.34417,
+      "boylam": 28.18333,
+      "derinlik_km": 7.02,
+      "buyukluk": 1.8,
+      "buyukluk_turu": "ML",
+      "yer": "Yatağan (Muğla)",
+      "kurum_olay_id": "597169",
+      "ham_satir": "2026-10-23 09:39:03 | 37.34417 | 28.18333 | 7.02 | ML | 1.8 | Yatağan (Muğla)"
+    },
+    "provenans": {
+      "adres": "https://deprem.afad.gov.tr/sondepremler",
+      "metin_sha256": "169e14870e259c96f3c312880e1c16e2bf94a6df99d8910cb434640116d44fe2",
+      "otomatik_ayristirildi": true
+    },
+    "veri_niteligi": "gercek",
+    "kaynak_incelemesi": {
+      "durum": "onaylandi",
+      "inceleyen": "Editör-1",
+      "zaman": "2026-10-27T12:07:15.629643+00:00",
+      "kaynak_url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597169",
+      "metin_sha256": "169e14870e259c96f3c312880e1c16e2bf94a6df99d8910cb434640116d44fe2",
+      "aciklama": "Kaynak/metin insan incelemesiyle havuza kabul edildi; olayın mutlak doğruluğu garantisi değildir."
+    }
+  },
+  {
+    "id": "K045",
+    "kurum": "AFAD",
+    "baslik": "Deprem kaydı · Akdeniz - Taşucu Körfezi - [09.74 km] Silifke (Mersin) · ML 2.5",
+    "tarih": "2026-10-23",
+    "sisteme_alinma": "2026-10-27T15:07:20",
+    "url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597170",
+    "metin": "AFAD tablo sütunları: Tarih(TS) | Enlem | Boylam | Derinlik(Km) | Tip | Büyüklük | Yer\n2026-10-23 09:38:05 | 36.233 | 33.86717 | 19.94 | ML | 2.5 | Akdeniz - Taşucu Körfezi - [09.74 km] Silifke (Mersin)",
+    "veri": {
+      "kayit_turu": "gerceklesen_deprem",
+      "olay_zamani": "2026-10-23 09:38:05",
+      "saat_dilimi": "Europe/Istanbul",
+      "enlem": 36.233,
+      "boylam": 33.86717,
+      "derinlik_km": 19.94,
+      "buyukluk": 2.5,
+      "buyukluk_turu": "ML",
+      "yer": "Akdeniz - Taşucu Körfezi - [09.74 km] Silifke (Mersin)",
+      "kurum_olay_id": "597170",
+      "ham_satir": "2026-10-23 09:38:05 | 36.233 | 33.86717 | 19.94 | ML | 2.5 | Akdeniz - Taşucu Körfezi - [09.74 km] Silifke (Mersin)"
+    },
+    "provenans": {
+      "adres": "https://deprem.afad.gov.tr/sondepremler",
+      "metin_sha256": "18070e2d76a2519b6e83ad560af633ff175af83ad764ff3a962e8b110a60fc05",
+      "otomatik_ayristirildi": true
+    },
+    "veri_niteligi": "gercek",
+    "kaynak_incelemesi": {
+      "durum": "onaylandi",
+      "inceleyen": "Editör-1",
+      "zaman": "2026-10-27T12:07:20.539897+00:00",
+      "kaynak_url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597170",
+      "metin_sha256": "18070e2d76a2519b6e83ad560af633ff175af83ad764ff3a962e8b110a60fc05",
+      "aciklama": "Kaynak/metin insan incelemesiyle havuza kabul edildi; olayın mutlak doğruluğu garantisi değildir."
+    }
+  },
+  {
+    "id": "K046",
+    "kurum": "AFAD",
+    "baslik": "Deprem kaydı · Ege Denizi - Edremit Körfezi - [06.55 km] Burhaniye (Balıkesir) · ML 1.1",
+    "tarih": "2026-10-23",
+    "sisteme_alinma": "2026-10-27T15:07:22",
+    "url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597168",
+    "metin": "AFAD tablo sütunları: Tarih(TS) | Enlem | Boylam | Derinlik(Km) | Tip | Büyüklük | Yer\n2026-10-23 08:32:39 | 39.5085 | 26.85733 | 7.09 | ML | 1.1 | Ege Denizi - Edremit Körfezi - [06.55 km] Burhaniye (Balıkesir)",
+    "veri": {
+      "kayit_turu": "gerceklesen_deprem",
+      "olay_zamani": "2026-10-23 08:32:39",
+      "saat_dilimi": "Europe/Istanbul",
+      "enlem": 39.5085,
+      "boylam": 26.85733,
+      "derinlik_km": 7.09,
+      "buyukluk": 1.1,
+      "buyukluk_turu": "ML",
+      "yer": "Ege Denizi - Edremit Körfezi - [06.55 km] Burhaniye (Balıkesir)",
+      "kurum_olay_id": "597168",
+      "ham_satir": "2026-10-23 08:32:39 | 39.5085 | 26.85733 | 7.09 | ML | 1.1 | Ege Denizi - Edremit Körfezi - [06.55 km] Burhaniye (Balıkesir)"
+    },
+    "provenans": {
+      "adres": "https://deprem.afad.gov.tr/sondepremler",
+      "metin_sha256": "25238b814fcbfc2a94fbc1c9cebcade0dec2095bf46f4592dffcb9d3bf048f79",
+      "otomatik_ayristirildi": true
+    },
+    "veri_niteligi": "gercek",
+    "kaynak_incelemesi": {
+      "durum": "onaylandi",
+      "inceleyen": "Editör-1",
+      "zaman": "2026-10-27T12:07:22.781244+00:00",
+      "kaynak_url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597168",
+      "metin_sha256": "25238b814fcbfc2a94fbc1c9cebcade0dec2095bf46f4592dffcb9d3bf048f79",
+      "aciklama": "Kaynak/metin insan incelemesiyle havuza kabul edildi; olayın mutlak doğruluğu garantisi değildir."
+    }
+  },
+  {
+    "id": "K047",
+    "kurum": "AFAD",
+    "baslik": "Deprem kaydı · Merkez (Bilecik) · ML 1.6",
+    "tarih": "2026-10-23",
+    "sisteme_alinma": "2026-10-27T15:07:24",
+    "url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597160",
+    "metin": "AFAD tablo sütunları: Tarih(TS) | Enlem | Boylam | Derinlik(Km) | Tip | Büyüklük | Yer\n2026-10-23 07:11:48 | 40.12733 | 29.9775 | 7.0 | ML | 1.6 | Merkez (Bilecik)",
+    "veri": {
+      "kayit_turu": "gerceklesen_deprem",
+      "olay_zamani": "2026-10-23 07:11:48",
+      "saat_dilimi": "Europe/Istanbul",
+      "enlem": 40.12733,
+      "boylam": 29.9775,
+      "derinlik_km": 7.0,
+      "buyukluk": 1.6,
+      "buyukluk_turu": "ML",
+      "yer": "Merkez (Bilecik)",
+      "kurum_olay_id": "597160",
+      "ham_satir": "2026-10-23 07:11:48 | 40.12733 | 29.9775 | 7.0 | ML | 1.6 | Merkez (Bilecik)"
+    },
+    "provenans": {
+      "adres": "https://deprem.afad.gov.tr/sondepremler",
+      "metin_sha256": "ede325acc05af0940baeda1ea8c5e80fc58582a82da79050f6ba9d72fd934d94",
+      "otomatik_ayristirildi": true
+    },
+    "veri_niteligi": "gercek",
+    "kaynak_incelemesi": {
+      "durum": "onaylandi",
+      "inceleyen": "Editör-1",
+      "zaman": "2026-10-27T12:07:24.808811+00:00",
+      "kaynak_url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597160",
+      "metin_sha256": "ede325acc05af0940baeda1ea8c5e80fc58582a82da79050f6ba9d72fd934d94",
+      "aciklama": "Kaynak/metin insan incelemesiyle havuza kabul edildi; olayın mutlak doğruluğu garantisi değildir."
+    }
+  },
+  {
+    "id": "K048",
+    "kurum": "AFAD",
+    "baslik": "Deprem kaydı · Şaphane (Kütahya) · ML 1.3",
+    "tarih": "2026-10-23",
+    "sisteme_alinma": "2026-10-27T15:07:26",
+    "url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597158",
+    "metin": "AFAD tablo sütunları: Tarih(TS) | Enlem | Boylam | Derinlik(Km) | Tip | Büyüklük | Yer\n2026-10-23 06:56:40 | 38.8905 | 29.16767 | 7.02 | ML | 1.3 | Şaphane (Kütahya)",
+    "veri": {
+      "kayit_turu": "gerceklesen_deprem",
+      "olay_zamani": "2026-10-23 06:56:40",
+      "saat_dilimi": "Europe/Istanbul",
+      "enlem": 38.8905,
+      "boylam": 29.16767,
+      "derinlik_km": 7.02,
+      "buyukluk": 1.3,
+      "buyukluk_turu": "ML",
+      "yer": "Şaphane (Kütahya)",
+      "kurum_olay_id": "597158",
+      "ham_satir": "2026-10-23 06:56:40 | 38.8905 | 29.16767 | 7.02 | ML | 1.3 | Şaphane (Kütahya)"
+    },
+    "provenans": {
+      "adres": "https://deprem.afad.gov.tr/sondepremler",
+      "metin_sha256": "ae9a1d96de43a9dff50f62c5dd3485596c593afcfb26be2ac080ab0f54dbcc49",
+      "otomatik_ayristirildi": true
+    },
+    "veri_niteligi": "gercek",
+    "kaynak_incelemesi": {
+      "durum": "onaylandi",
+      "inceleyen": "Editör-1",
+      "zaman": "2026-10-27T12:07:26.808150+00:00",
+      "kaynak_url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597158",
+      "metin_sha256": "ae9a1d96de43a9dff50f62c5dd3485596c593afcfb26be2ac080ab0f54dbcc49",
+      "aciklama": "Kaynak/metin insan incelemesiyle havuza kabul edildi; olayın mutlak doğruluğu garantisi değildir."
+    }
+  },
+  {
+    "id": "K049",
+    "kurum": "AFAD",
+    "baslik": "Deprem kaydı · Pınarbaşı (Kayseri) · ML 1.6",
+    "tarih": "2026-10-23",
+    "sisteme_alinma": "2026-10-27T15:07:32",
+    "url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597159",
+    "metin": "AFAD tablo sütunları: Tarih(TS) | Enlem | Boylam | Derinlik(Km) | Tip | Büyüklük | Yer\n2026-10-23 06:42:51 | 38.79617 | 36.51033 | 6.83 | ML | 1.6 | Pınarbaşı (Kayseri)",
+    "veri": {
+      "kayit_turu": "gerceklesen_deprem",
+      "olay_zamani": "2026-10-23 06:42:51",
+      "saat_dilimi": "Europe/Istanbul",
+      "enlem": 38.79617,
+      "boylam": 36.51033,
+      "derinlik_km": 6.83,
+      "buyukluk": 1.6,
+      "buyukluk_turu": "ML",
+      "yer": "Pınarbaşı (Kayseri)",
+      "kurum_olay_id": "597159",
+      "ham_satir": "2026-10-23 06:42:51 | 38.79617 | 36.51033 | 6.83 | ML | 1.6 | Pınarbaşı (Kayseri)"
+    },
+    "provenans": {
+      "adres": "https://deprem.afad.gov.tr/sondepremler",
+      "metin_sha256": "99069aa39b14e09a5fd7848bcd3d9da7b15215212c1413172d3d62ae3b9c778a",
+      "otomatik_ayristirildi": true
+    },
+    "veri_niteligi": "gercek",
+    "kaynak_incelemesi": {
+      "durum": "onaylandi",
+      "inceleyen": "Editör-1",
+      "zaman": "2026-10-27T12:07:32.994740+00:00",
+      "kaynak_url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597159",
+      "metin_sha256": "99069aa39b14e09a5fd7848bcd3d9da7b15215212c1413172d3d62ae3b9c778a",
+      "aciklama": "Kaynak/metin insan incelemesiyle havuza kabul edildi; olayın mutlak doğruluğu garantisi değildir."
+    }
+  },
+  {
+    "id": "K050",
+    "kurum": "AFAD",
+    "baslik": "Deprem kaydı · Yeşilyurt (Malatya) · ML 1.2",
+    "tarih": "2026-10-23",
+    "sisteme_alinma": "2026-10-27T15:07:35",
+    "url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597155",
+    "metin": "AFAD tablo sütunları: Tarih(TS) | Enlem | Boylam | Derinlik(Km) | Tip | Büyüklük | Yer\n2026-10-23 05:19:16 | 38.3075 | 38.19733 | 6.98 | ML | 1.2 | Yeşilyurt (Malatya)",
+    "veri": {
+      "kayit_turu": "gerceklesen_deprem",
+      "olay_zamani": "2026-10-23 05:19:16",
+      "saat_dilimi": "Europe/Istanbul",
+      "enlem": 38.3075,
+      "boylam": 38.19733,
+      "derinlik_km": 6.98,
+      "buyukluk": 1.2,
+      "buyukluk_turu": "ML",
+      "yer": "Yeşilyurt (Malatya)",
+      "kurum_olay_id": "597155",
+      "ham_satir": "2026-10-23 05:19:16 | 38.3075 | 38.19733 | 6.98 | ML | 1.2 | Yeşilyurt (Malatya)"
+    },
+    "provenans": {
+      "adres": "https://deprem.afad.gov.tr/sondepremler",
+      "metin_sha256": "3eaa7f1d9d346d8cf4152b27b5daf5f71fcc4b1aefa1093ea84d71fe7f6becf2",
+      "otomatik_ayristirildi": true
+    },
+    "veri_niteligi": "gercek",
+    "kaynak_incelemesi": {
+      "durum": "onaylandi",
+      "inceleyen": "Editör-1",
+      "zaman": "2026-10-27T12:07:35.262260+00:00",
+      "kaynak_url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597155",
+      "metin_sha256": "3eaa7f1d9d346d8cf4152b27b5daf5f71fcc4b1aefa1093ea84d71fe7f6becf2",
+      "aciklama": "Kaynak/metin insan incelemesiyle havuza kabul edildi; olayın mutlak doğruluğu garantisi değildir."
+    }
+  },
+  {
+    "id": "K051",
+    "kurum": "AFAD",
+    "baslik": "Deprem kaydı · Ege Denizi, Midilli Adası (Lesvos) - [31.12 km] Ayvalık (Balıkesir) · ML 1.4",
+    "tarih": "2026-10-23",
+    "sisteme_alinma": "2026-10-27T15:07:43",
+    "url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597166",
+    "metin": "AFAD tablo sütunları: Tarih(TS) | Enlem | Boylam | Derinlik(Km) | Tip | Büyüklük | Yer\n2026-10-23 05:08:57 | 39.17533 | 26.34317 | 7.0 | ML | 1.4 | Ege Denizi, Midilli Adası (Lesvos) - [31.12 km] Ayvalık (Balıkesir)",
+    "veri": {
+      "kayit_turu": "gerceklesen_deprem",
+      "olay_zamani": "2026-10-23 05:08:57",
+      "saat_dilimi": "Europe/Istanbul",
+      "enlem": 39.17533,
+      "boylam": 26.34317,
+      "derinlik_km": 7.0,
+      "buyukluk": 1.4,
+      "buyukluk_turu": "ML",
+      "yer": "Ege Denizi, Midilli Adası (Lesvos) - [31.12 km] Ayvalık (Balıkesir)",
+      "kurum_olay_id": "597166",
+      "ham_satir": "2026-10-23 05:08:57 | 39.17533 | 26.34317 | 7.0 | ML | 1.4 | Ege Denizi, Midilli Adası (Lesvos) - [31.12 km] Ayvalık (Balıkesir)"
+    },
+    "provenans": {
+      "adres": "https://deprem.afad.gov.tr/sondepremler",
+      "metin_sha256": "05f68230237e12127864091e90f509916865799506d089d37227a80f84de2fb6",
+      "otomatik_ayristirildi": true
+    },
+    "veri_niteligi": "gercek",
+    "kaynak_incelemesi": {
+      "durum": "onaylandi",
+      "inceleyen": "Editör-1",
+      "zaman": "2026-10-27T12:07:43.588039+00:00",
+      "kaynak_url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597166",
+      "metin_sha256": "05f68230237e12127864091e90f509916865799506d089d37227a80f84de2fb6",
+      "aciklama": "Kaynak/metin insan incelemesiyle havuza kabul edildi; olayın mutlak doğruluğu garantisi değildir."
+    }
+  },
+  {
+    "id": "K052",
+    "kurum": "AFAD",
+    "baslik": "Deprem kaydı · Akdeniz - [49.53 km] Alanya (Antalya) · ML 1.2",
+    "tarih": "2026-10-23",
+    "sisteme_alinma": "2026-10-27T15:07:45",
+    "url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597156",
+    "metin": "AFAD tablo sütunları: Tarih(TS) | Enlem | Boylam | Derinlik(Km) | Tip | Büyüklük | Yer\n2026-10-23 05:02:33 | 36.2775 | 31.4 | 14.7 | ML | 1.2 | Akdeniz - [49.53 km] Alanya (Antalya)",
+    "veri": {
+      "kayit_turu": "gerceklesen_deprem",
+      "olay_zamani": "2026-10-23 05:02:33",
+      "saat_dilimi": "Europe/Istanbul",
+      "enlem": 36.2775,
+      "boylam": 31.4,
+      "derinlik_km": 14.7,
+      "buyukluk": 1.2,
+      "buyukluk_turu": "ML",
+      "yer": "Akdeniz - [49.53 km] Alanya (Antalya)",
+      "kurum_olay_id": "597156",
+      "ham_satir": "2026-10-23 05:02:33 | 36.2775 | 31.4 | 14.7 | ML | 1.2 | Akdeniz - [49.53 km] Alanya (Antalya)"
+    },
+    "provenans": {
+      "adres": "https://deprem.afad.gov.tr/sondepremler",
+      "metin_sha256": "e6b706cfee2d0fb0592a21ac8a579410f8979665932b3b0e74fa3994fb7b93bd",
+      "otomatik_ayristirildi": true
+    },
+    "veri_niteligi": "gercek",
+    "kaynak_incelemesi": {
+      "durum": "onaylandi",
+      "inceleyen": "Editör-1",
+      "zaman": "2026-10-27T12:07:45.597512+00:00",
+      "kaynak_url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597156",
+      "metin_sha256": "e6b706cfee2d0fb0592a21ac8a579410f8979665932b3b0e74fa3994fb7b93bd",
+      "aciklama": "Kaynak/metin insan incelemesiyle havuza kabul edildi; olayın mutlak doğruluğu garantisi değildir."
+    }
+  },
+  {
+    "id": "K053",
+    "kurum": "AFAD",
+    "baslik": "Deprem kaydı · Simav (Kütahya) · ML 0.7",
+    "tarih": "2026-10-23",
+    "sisteme_alinma": "2026-10-27T15:07:55",
+    "url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597151",
+    "metin": "AFAD tablo sütunları: Tarih(TS) | Enlem | Boylam | Derinlik(Km) | Tip | Büyüklük | Yer\n2026-10-23 04:54:17 | 39.2295 | 28.92283 | 6.81 | ML | 0.7 | Simav (Kütahya)",
+    "veri": {
+      "kayit_turu": "gerceklesen_deprem",
+      "olay_zamani": "2026-10-23 04:54:17",
+      "saat_dilimi": "Europe/Istanbul",
+      "enlem": 39.2295,
+      "boylam": 28.92283,
+      "derinlik_km": 6.81,
+      "buyukluk": 0.7,
+      "buyukluk_turu": "ML",
+      "yer": "Simav (Kütahya)",
+      "kurum_olay_id": "597151",
+      "ham_satir": "2026-10-23 04:54:17 | 39.2295 | 28.92283 | 6.81 | ML | 0.7 | Simav (Kütahya)"
+    },
+    "provenans": {
+      "adres": "https://deprem.afad.gov.tr/sondepremler",
+      "metin_sha256": "158a24a7d5444c94ca07df3ca7a68d61cf9fa4d58154b2d46824a698fbb3d81a",
+      "otomatik_ayristirildi": true
+    },
+    "veri_niteligi": "gercek",
+    "kaynak_incelemesi": {
+      "durum": "onaylandi",
+      "inceleyen": "Editör-1",
+      "zaman": "2026-10-27T12:07:55.161131+00:00",
+      "kaynak_url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597151",
+      "metin_sha256": "158a24a7d5444c94ca07df3ca7a68d61cf9fa4d58154b2d46824a698fbb3d81a",
+      "aciklama": "Kaynak/metin insan incelemesiyle havuza kabul edildi; olayın mutlak doğruluğu garantisi değildir."
+    }
+  },
+  {
+    "id": "K054",
+    "kurum": "Boğaziçi Üniversitesi KRDAE BDTİM",
+    "baslik": "Kandilli deprem kaydı · EGE DENIZI",
+    "tarih": "2026-10-23",
+    "sisteme_alinma": "2026-10-27T15:07:57",
+    "url": "http://www.koeri.boun.edu.tr/scripts/lst9.asp#dayanak-event-e2d88d46afc26c7f7ca4",
+    "metin": "Kandilli sütunları: Tarih Saat Enlem(N) Boylam(E) Derinlik(km) MD ML Mw Yer Çözüm Niteliği\n2026.10.23 15:15:48  36.7117   26.2393       22.7      -.-  1.8  -.-   EGE DENIZI                                        İlksel",
+    "veri": {
+      "kayit_turu": "gerceklesen_deprem",
+      "olay_zamani": "2026.10.23 15:15:48",
+      "saat_dilimi": "kaynakta_dogrulanmadi",
+      "enlem": 36.7117,
+      "boylam": 26.2393,
+      "derinlik_km": 22.7,
+      "buyuklukler": {
+        "ML": 1.8
+      },
+      "yer": "EGE DENIZI",
+      "cozum_niteligi": "İlksel",
+      "ham_satir": "2026.10.23 15:15:48  36.7117   26.2393       22.7      -.-  1.8  -.-   EGE DENIZI                                        İlksel"
+    },
+    "provenans": {
+      "adres": "http://www.koeri.boun.edu.tr/scripts/lst9.asp",
+      "metin_sha256": "084e4ae837184f0b055c71f6d0b20234ebf57f69d9f1a44b3a86ac60d75d026f",
+      "otomatik_ayristirildi": true
+    },
+    "veri_niteligi": "gercek",
+    "kaynak_incelemesi": {
+      "durum": "onaylandi",
+      "inceleyen": "Editör-1",
+      "zaman": "2026-10-27T12:07:57.444291+00:00",
+      "kaynak_url": "http://www.koeri.boun.edu.tr/scripts/lst9.asp#dayanak-event-e2d88d46afc26c7f7ca4",
+      "metin_sha256": "084e4ae837184f0b055c71f6d0b20234ebf57f69d9f1a44b3a86ac60d75d026f",
+      "aciklama": "Kaynak/metin insan incelemesiyle havuza kabul edildi; olayın mutlak doğruluğu garantisi değildir."
+    }
+  },
+  {
+    "id": "K055",
+    "kurum": "Boğaziçi Üniversitesi KRDAE BDTİM",
+    "baslik": "Kandilli deprem kaydı · YEMISLI-SIMAV (KUTAHYA)",
+    "tarih": "2026-10-23",
+    "sisteme_alinma": "2026-10-27T15:07:59",
+    "url": "http://www.koeri.boun.edu.tr/scripts/lst9.asp#dayanak-event-02914b3161a1e1145c77",
+    "metin": "Kandilli sütunları: Tarih Saat Enlem(N) Boylam(E) Derinlik(km) MD ML Mw Yer Çözüm Niteliği\n2026.10.23 14:39:18  39.2352   28.9817       11.8      -.-  1.7  -.-   YEMISLI-SIMAV (KUTAHYA)                           İlksel",
+    "veri": {
+      "kayit_turu": "gerceklesen_deprem",
+      "olay_zamani": "2026.10.23 14:39:18",
+      "saat_dilimi": "kaynakta_dogrulanmadi",
+      "enlem": 39.2352,
+      "boylam": 28.9817,
+      "derinlik_km": 11.8,
+      "buyuklukler": {
+        "ML": 1.7
+      },
+      "yer": "YEMISLI-SIMAV (KUTAHYA)",
+      "cozum_niteligi": "İlksel",
+      "ham_satir": "2026.10.23 14:39:18  39.2352   28.9817       11.8      -.-  1.7  -.-   YEMISLI-SIMAV (KUTAHYA)                           İlksel"
+    },
+    "provenans": {
+      "adres": "http://www.koeri.boun.edu.tr/scripts/lst9.asp",
+      "metin_sha256": "7e315c136d900a6e4899931e76eccd102eb13db780019f4449aaaa0ff6de4157",
+      "otomatik_ayristirildi": true
+    },
+    "veri_niteligi": "gercek",
+    "kaynak_incelemesi": {
+      "durum": "onaylandi",
+      "inceleyen": "Editör-1",
+      "zaman": "2026-10-27T12:07:59.479328+00:00",
+      "kaynak_url": "http://www.koeri.boun.edu.tr/scripts/lst9.asp#dayanak-event-02914b3161a1e1145c77",
+      "metin_sha256": "7e315c136d900a6e4899931e76eccd102eb13db780019f4449aaaa0ff6de4157",
+      "aciklama": "Kaynak/metin insan incelemesiyle havuza kabul edildi; olayın mutlak doğruluğu garantisi değildir."
+    }
+  },
+  {
+    "id": "K056",
+    "kurum": "Boğaziçi Üniversitesi KRDAE BDTİM",
+    "baslik": "Kandilli deprem kaydı · YUNANISTAN",
+    "tarih": "2026-10-23",
+    "sisteme_alinma": "2026-10-27T15:08:01",
+    "url": "http://www.koeri.boun.edu.tr/scripts/lst9.asp#dayanak-event-51fddfeea5934ccf4270",
+    "metin": "Kandilli sütunları: Tarih Saat Enlem(N) Boylam(E) Derinlik(km) MD ML Mw Yer Çözüm Niteliği\n2026.10.23 14:26:49  40.2505   24.0945        6.2      -.-  2.3  -.-   YUNANISTAN                                        İlksel",
+    "veri": {
+      "kayit_turu": "gerceklesen_deprem",
+      "olay_zamani": "2026.10.23 14:26:49",
+      "saat_dilimi": "kaynakta_dogrulanmadi",
+      "enlem": 40.2505,
+      "boylam": 24.0945,
+      "derinlik_km": 6.2,
+      "buyuklukler": {
+        "ML": 2.3
+      },
+      "yer": "YUNANISTAN",
+      "cozum_niteligi": "İlksel",
+      "ham_satir": "2026.10.23 14:26:49  40.2505   24.0945        6.2      -.-  2.3  -.-   YUNANISTAN                                        İlksel"
+    },
+    "provenans": {
+      "adres": "http://www.koeri.boun.edu.tr/scripts/lst9.asp",
+      "metin_sha256": "03117506835a358701b541756a5e8f6fcb686f671f5f4ebf5b7d36b4ba2d7032",
+      "otomatik_ayristirildi": true
+    },
+    "veri_niteligi": "gercek",
+    "kaynak_incelemesi": {
+      "durum": "onaylandi",
+      "inceleyen": "Editör-1",
+      "zaman": "2026-10-27T12:08:01.828750+00:00",
+      "kaynak_url": "http://www.koeri.boun.edu.tr/scripts/lst9.asp#dayanak-event-51fddfeea5934ccf4270",
+      "metin_sha256": "03117506835a358701b541756a5e8f6fcb686f671f5f4ebf5b7d36b4ba2d7032",
+      "aciklama": "Kaynak/metin insan incelemesiyle havuza kabul edildi; olayın mutlak doğruluğu garantisi değildir."
+    }
+  },
+  {
+    "id": "K057",
+    "kurum": "Boğaziçi Üniversitesi KRDAE BDTİM",
+    "baslik": "Kandilli deprem kaydı · ASAGIHACIBEKIR-BALA (ANKARA)",
+    "tarih": "2026-10-23",
+    "sisteme_alinma": "2026-10-27T15:08:20",
+    "url": "http://www.koeri.boun.edu.tr/scripts/lst9.asp#dayanak-event-37bdc27de2eebc6b80b7",
+    "metin": "Kandilli sütunları: Tarih Saat Enlem(N) Boylam(E) Derinlik(km) MD ML Mw Yer Çözüm Niteliği\n2026.10.23 13:26:51  39.3972   33.3145        0.0      -.-  1.3  -.-   ASAGIHACIBEKIR-BALA (ANKARA)                      İlksel",
+    "veri": {
+      "kayit_turu": "gerceklesen_deprem",
+      "olay_zamani": "2026.10.23 13:26:51",
+      "saat_dilimi": "kaynakta_dogrulanmadi",
+      "enlem": 39.3972,
+      "boylam": 33.3145,
+      "derinlik_km": 0.0,
+      "buyuklukler": {
+        "ML": 1.3
+      },
+      "yer": "ASAGIHACIBEKIR-BALA (ANKARA)",
+      "cozum_niteligi": "İlksel",
+      "ham_satir": "2026.10.23 13:26:51  39.3972   33.3145        0.0      -.-  1.3  -.-   ASAGIHACIBEKIR-BALA (ANKARA)                      İlksel"
+    },
+    "provenans": {
+      "adres": "http://www.koeri.boun.edu.tr/scripts/lst9.asp",
+      "metin_sha256": "ae82763483a7507ebb4c04231b83eba3e1ae033c1423d164ae0215c875bbca3f",
+      "otomatik_ayristirildi": true
+    },
+    "veri_niteligi": "gercek",
+    "kaynak_incelemesi": {
+      "durum": "onaylandi",
+      "inceleyen": "Editör-1",
+      "zaman": "2026-10-27T12:08:20.870236+00:00",
+      "kaynak_url": "http://www.koeri.boun.edu.tr/scripts/lst9.asp#dayanak-event-37bdc27de2eebc6b80b7",
+      "metin_sha256": "ae82763483a7507ebb4c04231b83eba3e1ae033c1423d164ae0215c875bbca3f",
+      "aciklama": "Kaynak/metin insan incelemesiyle havuza kabul edildi; olayın mutlak doğruluğu garantisi değildir."
+    }
+  },
+  {
+    "id": "K058",
+    "kurum": "Boğaziçi Üniversitesi KRDAE BDTİM",
+    "baslik": "Kandilli deprem kaydı · ATAYURT-SILIFKE (MERSIN)",
+    "tarih": "2026-10-23",
+    "sisteme_alinma": "2026-10-27T15:08:23",
+    "url": "http://www.koeri.boun.edu.tr/scripts/lst9.asp#dayanak-event-a466c190cdd1875bb48e",
+    "metin": "Kandilli sütunları: Tarih Saat Enlem(N) Boylam(E) Derinlik(km) MD ML Mw Yer Çözüm Niteliği\n2026.10.23 13:21:55  36.3953   34.0303       10.5      -.-  1.0  -.-   ATAYURT-SILIFKE (MERSIN)                          İlksel",
+    "veri": {
+      "kayit_turu": "gerceklesen_deprem",
+      "olay_zamani": "2026.10.23 13:21:55",
+      "saat_dilimi": "kaynakta_dogrulanmadi",
+      "enlem": 36.3953,
+      "boylam": 34.0303,
+      "derinlik_km": 10.5,
+      "buyuklukler": {
+        "ML": 1.0
+      },
+      "yer": "ATAYURT-SILIFKE (MERSIN)",
+      "cozum_niteligi": "İlksel",
+      "ham_satir": "2026.10.23 13:21:55  36.3953   34.0303       10.5      -.-  1.0  -.-   ATAYURT-SILIFKE (MERSIN)                          İlksel"
+    },
+    "provenans": {
+      "adres": "http://www.koeri.boun.edu.tr/scripts/lst9.asp",
+      "metin_sha256": "e477fee875e766b52544e775bf754c1e04595cddc5ea3a9d724793ef09d17d69",
+      "otomatik_ayristirildi": true
+    },
+    "veri_niteligi": "gercek",
+    "kaynak_incelemesi": {
+      "durum": "onaylandi",
+      "inceleyen": "Editör-1",
+      "zaman": "2026-10-27T12:08:23.208381+00:00",
+      "kaynak_url": "http://www.koeri.boun.edu.tr/scripts/lst9.asp#dayanak-event-a466c190cdd1875bb48e",
+      "metin_sha256": "e477fee875e766b52544e775bf754c1e04595cddc5ea3a9d724793ef09d17d69",
+      "aciklama": "Kaynak/metin insan incelemesiyle havuza kabul edildi; olayın mutlak doğruluğu garantisi değildir."
+    }
+  },
+  {
+    "id": "K059",
+    "kurum": "Boğaziçi Üniversitesi KRDAE BDTİM",
+    "baslik": "Kandilli deprem kaydı · BAYIRKOY-MILAS (MUGLA)",
+    "tarih": "2026-10-23",
+    "sisteme_alinma": "2026-10-27T15:08:25",
+    "url": "http://www.koeri.boun.edu.tr/scripts/lst9.asp#dayanak-event-37eab968a96f56feae4a",
+    "metin": "Kandilli sütunları: Tarih Saat Enlem(N) Boylam(E) Derinlik(km) MD ML Mw Yer Çözüm Niteliği\n2026.10.23 13:12:05  37.1058   27.9022        0.0      -.-  1.2  -.-   BAYIRKOY-MILAS (MUGLA)                            İlksel",
+    "veri": {
+      "kayit_turu": "gerceklesen_deprem",
+      "olay_zamani": "2026.10.23 13:12:05",
+      "saat_dilimi": "kaynakta_dogrulanmadi",
+      "enlem": 37.1058,
+      "boylam": 27.9022,
+      "derinlik_km": 0.0,
+      "buyuklukler": {
+        "ML": 1.2
+      },
+      "yer": "BAYIRKOY-MILAS (MUGLA)",
+      "cozum_niteligi": "İlksel",
+      "ham_satir": "2026.10.23 13:12:05  37.1058   27.9022        0.0      -.-  1.2  -.-   BAYIRKOY-MILAS (MUGLA)                            İlksel"
+    },
+    "provenans": {
+      "adres": "http://www.koeri.boun.edu.tr/scripts/lst9.asp",
+      "metin_sha256": "8295f5be83c9c42c9c078c481ab22f25c90047c9b75a77466b115618e00b3fd5",
+      "otomatik_ayristirildi": true
+    },
+    "veri_niteligi": "gercek",
+    "kaynak_incelemesi": {
+      "durum": "onaylandi",
+      "inceleyen": "Editör-1",
+      "zaman": "2026-10-27T12:08:25.233274+00:00",
+      "kaynak_url": "http://www.koeri.boun.edu.tr/scripts/lst9.asp#dayanak-event-37eab968a96f56feae4a",
+      "metin_sha256": "8295f5be83c9c42c9c078c481ab22f25c90047c9b75a77466b115618e00b3fd5",
+      "aciklama": "Kaynak/metin insan incelemesiyle havuza kabul edildi; olayın mutlak doğruluğu garantisi değildir."
+    }
+  },
+  {
+    "id": "K060",
+    "kurum": "Boğaziçi Üniversitesi KRDAE BDTİM",
+    "baslik": "Kandilli deprem kaydı · YEMISLI-SIMAV (KUTAHYA)",
+    "tarih": "2026-10-23",
+    "sisteme_alinma": "2026-10-27T15:08:27",
+    "url": "http://www.koeri.boun.edu.tr/scripts/lst9.asp#dayanak-event-4af7bd0de6a4dc159fb6",
+    "metin": "Kandilli sütunları: Tarih Saat Enlem(N) Boylam(E) Derinlik(km) MD ML Mw Yer Çözüm Niteliği\n2026.10.23 10:16:28  39.2490   28.9835       14.4      -.-  1.8  -.-   YEMISLI-SIMAV (KUTAHYA)                           İlksel",
+    "veri": {
+      "kayit_turu": "gerceklesen_deprem",
+      "olay_zamani": "2026.10.23 10:16:28",
+      "saat_dilimi": "kaynakta_dogrulanmadi",
+      "enlem": 39.249,
+      "boylam": 28.9835,
+      "derinlik_km": 14.4,
+      "buyuklukler": {
+        "ML": 1.8
+      },
+      "yer": "YEMISLI-SIMAV (KUTAHYA)",
+      "cozum_niteligi": "İlksel",
+      "ham_satir": "2026.10.23 10:16:28  39.2490   28.9835       14.4      -.-  1.8  -.-   YEMISLI-SIMAV (KUTAHYA)                           İlksel"
+    },
+    "provenans": {
+      "adres": "http://www.koeri.boun.edu.tr/scripts/lst9.asp",
+      "metin_sha256": "6f961c109f280713a17515ec5a660c71d92c7706bc1cd345067fed97843ee8d9",
+      "otomatik_ayristirildi": true
+    },
+    "veri_niteligi": "gercek",
+    "kaynak_incelemesi": {
+      "durum": "onaylandi",
+      "inceleyen": "Editör-1",
+      "zaman": "2026-10-27T12:08:27.456739+00:00",
+      "kaynak_url": "http://www.koeri.boun.edu.tr/scripts/lst9.asp#dayanak-event-4af7bd0de6a4dc159fb6",
+      "metin_sha256": "6f961c109f280713a17515ec5a660c71d92c7706bc1cd345067fed97843ee8d9",
+      "aciklama": "Kaynak/metin insan incelemesiyle havuza kabul edildi; olayın mutlak doğruluğu garantisi değildir."
+    }
+  },
+  {
+    "id": "K061",
+    "kurum": "Boğaziçi Üniversitesi KRDAE BDTİM",
+    "baslik": "Kandilli deprem kaydı · ASLANDEDE-SINDIRGI (BALIKESIR)",
+    "tarih": "2026-10-23",
+    "sisteme_alinma": "2026-10-27T15:08:29",
+    "url": "http://www.koeri.boun.edu.tr/scripts/lst9.asp#dayanak-event-55ec3dabd998d038767e",
+    "metin": "Kandilli sütunları: Tarih Saat Enlem(N) Boylam(E) Derinlik(km) MD ML Mw Yer Çözüm Niteliği\n2026.10.23 09:50:11  39.2053   28.3038       16.1      -.-  2.3  -.-   ASLANDEDE-SINDIRGI (BALIKESIR)                    İlksel",
+    "veri": {
+      "kayit_turu": "gerceklesen_deprem",
+      "olay_zamani": "2026.10.23 09:50:11",
+      "saat_dilimi": "kaynakta_dogrulanmadi",
+      "enlem": 39.2053,
+      "boylam": 28.3038,
+      "derinlik_km": 16.1,
+      "buyuklukler": {
+        "ML": 2.3
+      },
+      "yer": "ASLANDEDE-SINDIRGI (BALIKESIR)",
+      "cozum_niteligi": "İlksel",
+      "ham_satir": "2026.10.23 09:50:11  39.2053   28.3038       16.1      -.-  2.3  -.-   ASLANDEDE-SINDIRGI (BALIKESIR)                    İlksel"
+    },
+    "provenans": {
+      "adres": "http://www.koeri.boun.edu.tr/scripts/lst9.asp",
+      "metin_sha256": "b96beacedbddbabc61833d2d93773bc67319b7e396fc39b4458be4a203d2d8bd",
+      "otomatik_ayristirildi": true
+    },
+    "veri_niteligi": "gercek",
+    "kaynak_incelemesi": {
+      "durum": "onaylandi",
+      "inceleyen": "Editör-1",
+      "zaman": "2026-10-27T12:08:29.552240+00:00",
+      "kaynak_url": "http://www.koeri.boun.edu.tr/scripts/lst9.asp#dayanak-event-55ec3dabd998d038767e",
+      "metin_sha256": "b96beacedbddbabc61833d2d93773bc67319b7e396fc39b4458be4a203d2d8bd",
+      "aciklama": "Kaynak/metin insan incelemesiyle havuza kabul edildi; olayın mutlak doğruluğu garantisi değildir."
+    }
+  },
+  {
+    "id": "K062",
+    "kurum": "Boğaziçi Üniversitesi KRDAE BDTİM",
+    "baslik": "Kandilli deprem kaydı · SILIFKE ACIKLARI-MERSIN (AKDENIZ)",
+    "tarih": "2026-10-23",
+    "sisteme_alinma": "2026-10-27T15:08:31",
+    "url": "http://www.koeri.boun.edu.tr/scripts/lst9.asp#dayanak-event-b6ff0988a6f8254acde1",
+    "metin": "Kandilli sütunları: Tarih Saat Enlem(N) Boylam(E) Derinlik(km) MD ML Mw Yer Çözüm Niteliği\n2026.10.23 09:38:05  36.2343   33.8665       25.3      -.-  2.7  -.-   SILIFKE ACIKLARI-MERSIN (AKDENIZ)                 REVIZE02   (2026.10.23 09:38:05)",
+    "veri": {
+      "kayit_turu": "gerceklesen_deprem",
+      "olay_zamani": "2026.10.23 09:38:05",
+      "saat_dilimi": "kaynakta_dogrulanmadi",
+      "enlem": 36.2343,
+      "boylam": 33.8665,
+      "derinlik_km": 25.3,
+      "buyuklukler": {
+        "ML": 2.7
+      },
+      "yer": "SILIFKE ACIKLARI-MERSIN (AKDENIZ)",
+      "cozum_niteligi": "REVIZE02   (2026.10.23 09:38:05)",
+      "ham_satir": "2026.10.23 09:38:05  36.2343   33.8665       25.3      -.-  2.7  -.-   SILIFKE ACIKLARI-MERSIN (AKDENIZ)                 REVIZE02   (2026.10.23 09:38:05)"
+    },
+    "provenans": {
+      "adres": "http://www.koeri.boun.edu.tr/scripts/lst9.asp",
+      "metin_sha256": "cf375fb66c9846d31951b660c39c6ec0e5ca233a163996f7db3c25a551c69f73",
+      "otomatik_ayristirildi": true
+    },
+    "veri_niteligi": "gercek",
+    "kaynak_incelemesi": {
+      "durum": "onaylandi",
+      "inceleyen": "Editör-1",
+      "zaman": "2026-10-27T12:08:31.722948+00:00",
+      "kaynak_url": "http://www.koeri.boun.edu.tr/scripts/lst9.asp#dayanak-event-b6ff0988a6f8254acde1",
+      "metin_sha256": "cf375fb66c9846d31951b660c39c6ec0e5ca233a163996f7db3c25a551c69f73",
+      "aciklama": "Kaynak/metin insan incelemesiyle havuza kabul edildi; olayın mutlak doğruluğu garantisi değildir."
+    }
+  },
+  {
+    "id": "K063",
+    "kurum": "Boğaziçi Üniversitesi KRDAE BDTİM",
+    "baslik": "Kandilli deprem kaydı · GULUMBE-(BILECIK)",
+    "tarih": "2026-10-23",
+    "sisteme_alinma": "2026-10-27T15:08:34",
+    "url": "http://www.koeri.boun.edu.tr/scripts/lst9.asp#dayanak-event-84c0df333f9b626c6bf2",
+    "metin": "Kandilli sütunları: Tarih Saat Enlem(N) Boylam(E) Derinlik(km) MD ML Mw Yer Çözüm Niteliği\n2026.10.23 08:34:35  40.1907   29.9797        0.0      -.-  1.4  -.-   GULUMBE-(BILECIK)                                 İlksel",
+    "veri": {
+      "kayit_turu": "gerceklesen_deprem",
+      "olay_zamani": "2026.10.23 08:34:35",
+      "saat_dilimi": "kaynakta_dogrulanmadi",
+      "enlem": 40.1907,
+      "boylam": 29.9797,
+      "derinlik_km": 0.0,
+      "buyuklukler": {
+        "ML": 1.4
+      },
+      "yer": "GULUMBE-(BILECIK)",
+      "cozum_niteligi": "İlksel",
+      "ham_satir": "2026.10.23 08:34:35  40.1907   29.9797        0.0      -.-  1.4  -.-   GULUMBE-(BILECIK)                                 İlksel"
+    },
+    "provenans": {
+      "adres": "http://www.koeri.boun.edu.tr/scripts/lst9.asp",
+      "metin_sha256": "6dac37b48ad04cb2a706128af540bce306bcf14f9062848edaac6f1c4778e3c4",
+      "otomatik_ayristirildi": true
+    },
+    "veri_niteligi": "gercek",
+    "kaynak_incelemesi": {
+      "durum": "onaylandi",
+      "inceleyen": "Editör-1",
+      "zaman": "2026-10-27T12:08:34.078899+00:00",
+      "kaynak_url": "http://www.koeri.boun.edu.tr/scripts/lst9.asp#dayanak-event-84c0df333f9b626c6bf2",
+      "metin_sha256": "6dac37b48ad04cb2a706128af540bce306bcf14f9062848edaac6f1c4778e3c4",
+      "aciklama": "Kaynak/metin insan incelemesiyle havuza kabul edildi; olayın mutlak doğruluğu garantisi değildir."
+    }
+  },
+  {
+    "id": "K064",
+    "kurum": "Boğaziçi Üniversitesi KRDAE BDTİM",
+    "baslik": "Kandilli deprem kaydı · MALAZ-GORDES (MANISA)",
+    "tarih": "2026-10-23",
+    "sisteme_alinma": "2026-10-27T15:08:36",
+    "url": "http://www.koeri.boun.edu.tr/scripts/lst9.asp#dayanak-event-2472e1a4f962cc2d2be4",
+    "metin": "Kandilli sütunları: Tarih Saat Enlem(N) Boylam(E) Derinlik(km) MD ML Mw Yer Çözüm Niteliği\n2026.10.23 07:39:29  39.0802   28.3008       14.4      -.-  1.3  -.-   MALAZ-GORDES (MANISA)                             İlksel",
+    "veri": {
+      "kayit_turu": "gerceklesen_deprem",
+      "olay_zamani": "2026.10.23 07:39:29",
+      "saat_dilimi": "kaynakta_dogrulanmadi",
+      "enlem": 39.0802,
+      "boylam": 28.3008,
+      "derinlik_km": 14.4,
+      "buyuklukler": {
+        "ML": 1.3
+      },
+      "yer": "MALAZ-GORDES (MANISA)",
+      "cozum_niteligi": "İlksel",
+      "ham_satir": "2026.10.23 07:39:29  39.0802   28.3008       14.4      -.-  1.3  -.-   MALAZ-GORDES (MANISA)                             İlksel"
+    },
+    "provenans": {
+      "adres": "http://www.koeri.boun.edu.tr/scripts/lst9.asp",
+      "metin_sha256": "318784e5bbe37057be2a4dd6f722dab5331978563efda09da9b3d1e57370a4d8",
+      "otomatik_ayristirildi": true
+    },
+    "veri_niteligi": "gercek",
+    "kaynak_incelemesi": {
+      "durum": "onaylandi",
+      "inceleyen": "Editör-1",
+      "zaman": "2026-10-27T12:08:36.350910+00:00",
+      "kaynak_url": "http://www.koeri.boun.edu.tr/scripts/lst9.asp#dayanak-event-2472e1a4f962cc2d2be4",
+      "metin_sha256": "318784e5bbe37057be2a4dd6f722dab5331978563efda09da9b3d1e57370a4d8",
+      "aciklama": "Kaynak/metin insan incelemesiyle havuza kabul edildi; olayın mutlak doğruluğu garantisi değildir."
+    }
+  },
+  {
+    "id": "K065",
+    "kurum": "Boğaziçi Üniversitesi KRDAE BDTİM",
+    "baslik": "Kandilli deprem kaydı · CANTIRLI-BEYPAZARI (ANKARA)",
+    "tarih": "2026-10-23",
+    "sisteme_alinma": "2026-10-27T15:08:42",
+    "url": "http://www.koeri.boun.edu.tr/scripts/lst9.asp#dayanak-event-e76530b2b54290214e96",
+    "metin": "Kandilli sütunları: Tarih Saat Enlem(N) Boylam(E) Derinlik(km) MD ML Mw Yer Çözüm Niteliği\n2026.10.23 07:28:04  40.1610   31.7587        5.0      -.-  2.2  -.-   CANTIRLI-BEYPAZARI (ANKARA)                       İlksel",
+    "veri": {
+      "kayit_turu": "gerceklesen_deprem",
+      "olay_zamani": "2026.10.23 07:28:04",
+      "saat_dilimi": "kaynakta_dogrulanmadi",
+      "enlem": 40.161,
+      "boylam": 31.7587,
+      "derinlik_km": 5.0,
+      "buyuklukler": {
+        "ML": 2.2
+      },
+      "yer": "CANTIRLI-BEYPAZARI (ANKARA)",
+      "cozum_niteligi": "İlksel",
+      "ham_satir": "2026.10.23 07:28:04  40.1610   31.7587        5.0      -.-  2.2  -.-   CANTIRLI-BEYPAZARI (ANKARA)                       İlksel"
+    },
+    "provenans": {
+      "adres": "http://www.koeri.boun.edu.tr/scripts/lst9.asp",
+      "metin_sha256": "04931edb11a065df17c3c3b18ae3259a1d36eac9d6311c17f7478df5d655b18e",
+      "otomatik_ayristirildi": true
+    },
+    "veri_niteligi": "gercek",
+    "kaynak_incelemesi": {
+      "durum": "onaylandi",
+      "inceleyen": "Editör-1",
+      "zaman": "2026-10-27T12:08:42.899871+00:00",
+      "kaynak_url": "http://www.koeri.boun.edu.tr/scripts/lst9.asp#dayanak-event-e76530b2b54290214e96",
+      "metin_sha256": "04931edb11a065df17c3c3b18ae3259a1d36eac9d6311c17f7478df5d655b18e",
+      "aciklama": "Kaynak/metin insan incelemesiyle havuza kabul edildi; olayın mutlak doğruluğu garantisi değildir."
+    }
+  },
+  {
+    "id": "K066",
+    "kurum": "Boğaziçi Üniversitesi KRDAE BDTİM",
+    "baslik": "Kandilli deprem kaydı · AVDAN-AKOREN (KONYA)",
+    "tarih": "2026-10-23",
+    "sisteme_alinma": "2026-10-27T15:08:44",
+    "url": "http://www.koeri.boun.edu.tr/scripts/lst9.asp#dayanak-event-28a0cca9bc9fbda85bd7",
+    "metin": "Kandilli sütunları: Tarih Saat Enlem(N) Boylam(E) Derinlik(km) MD ML Mw Yer Çözüm Niteliği\n2026.10.23 07:24:05  37.2827   32.2955       17.2      -.-  1.4  -.-   AVDAN-AKOREN (KONYA)                              İlksel",
+    "veri": {
+      "kayit_turu": "gerceklesen_deprem",
+      "olay_zamani": "2026.10.23 07:24:05",
+      "saat_dilimi": "kaynakta_dogrulanmadi",
+      "enlem": 37.2827,
+      "boylam": 32.2955,
+      "derinlik_km": 17.2,
+      "buyuklukler": {
+        "ML": 1.4
+      },
+      "yer": "AVDAN-AKOREN (KONYA)",
+      "cozum_niteligi": "İlksel",
+      "ham_satir": "2026.10.23 07:24:05  37.2827   32.2955       17.2      -.-  1.4  -.-   AVDAN-AKOREN (KONYA)                              İlksel"
+    },
+    "provenans": {
+      "adres": "http://www.koeri.boun.edu.tr/scripts/lst9.asp",
+      "metin_sha256": "369c648d5c4dc8575e3f923baf1540d3bfdbcc5a869bbf67e0a39cfafae8b6a4",
+      "otomatik_ayristirildi": true
+    },
+    "veri_niteligi": "gercek",
+    "kaynak_incelemesi": {
+      "durum": "onaylandi",
+      "inceleyen": "Editör-1",
+      "zaman": "2026-10-27T12:08:44.671066+00:00",
+      "kaynak_url": "http://www.koeri.boun.edu.tr/scripts/lst9.asp#dayanak-event-28a0cca9bc9fbda85bd7",
+      "metin_sha256": "369c648d5c4dc8575e3f923baf1540d3bfdbcc5a869bbf67e0a39cfafae8b6a4",
+      "aciklama": "Kaynak/metin insan incelemesiyle havuza kabul edildi; olayın mutlak doğruluğu garantisi değildir."
+    }
+  },
+  {
+    "id": "K067",
+    "kurum": "Boğaziçi Üniversitesi KRDAE BDTİM",
+    "baslik": "Kandilli deprem kaydı · DUTLIMAN-BANDIRMA (BALIKESIR)",
+    "tarih": "2026-10-23",
+    "sisteme_alinma": "2026-10-27T15:09:04",
+    "url": "http://www.koeri.boun.edu.tr/scripts/lst9.asp#dayanak-event-fa0a2246cda052ec17f0",
+    "metin": "Kandilli sütunları: Tarih Saat Enlem(N) Boylam(E) Derinlik(km) MD ML Mw Yer Çözüm Niteliği\n2026.10.23 07:02:55  40.3855   28.0642        3.8      -.-  1.4  -.-   DUTLIMAN-BANDIRMA (BALIKESIR)                     İlksel",
+    "veri": {
+      "kayit_turu": "gerceklesen_deprem",
+      "olay_zamani": "2026.10.23 07:02:55",
+      "saat_dilimi": "kaynakta_dogrulanmadi",
+      "enlem": 40.3855,
+      "boylam": 28.0642,
+      "derinlik_km": 3.8,
+      "buyuklukler": {
+        "ML": 1.4
+      },
+      "yer": "DUTLIMAN-BANDIRMA (BALIKESIR)",
+      "cozum_niteligi": "İlksel",
+      "ham_satir": "2026.10.23 07:02:55  40.3855   28.0642        3.8      -.-  1.4  -.-   DUTLIMAN-BANDIRMA (BALIKESIR)                     İlksel"
+    },
+    "provenans": {
+      "adres": "http://www.koeri.boun.edu.tr/scripts/lst9.asp",
+      "metin_sha256": "8c8099e03a61f20c931f0dac2b598bb2e43883c52537f075e67275d4660839eb",
+      "otomatik_ayristirildi": true
+    },
+    "veri_niteligi": "gercek",
+    "kaynak_incelemesi": {
+      "durum": "onaylandi",
+      "inceleyen": "Editör-1",
+      "zaman": "2026-10-27T12:09:04.504981+00:00",
+      "kaynak_url": "http://www.koeri.boun.edu.tr/scripts/lst9.asp#dayanak-event-fa0a2246cda052ec17f0",
+      "metin_sha256": "8c8099e03a61f20c931f0dac2b598bb2e43883c52537f075e67275d4660839eb",
+      "aciklama": "Kaynak/metin insan incelemesiyle havuza kabul edildi; olayın mutlak doğruluğu garantisi değildir."
+    }
+  },
+  {
+    "id": "K068",
+    "kurum": "Boğaziçi Üniversitesi KRDAE BDTİM",
+    "baslik": "Kandilli deprem kaydı · ANTALYA KORFEZI (AKDENIZ)",
+    "tarih": "2026-10-23",
+    "sisteme_alinma": "2026-11-04T12:16:12",
+    "url": "http://www.koeri.boun.edu.tr/scripts/lst9.asp#dayanak-event-fc7d9d2caf0a743e7e8d",
+    "metin": "Kandilli sütunları: Tarih Saat Enlem(N) Boylam(E) Derinlik(km) MD ML Mw Yer Çözüm Niteliği\n2026.10.23 05:02:31  36.2058   31.4427       10.7      -.-  1.5  -.-   ANTALYA KORFEZI (AKDENIZ)                         İlksel",
+    "veri": {
+      "kayit_turu": "gerceklesen_deprem",
+      "olay_zamani": "2026.10.23 05:02:31",
+      "saat_dilimi": "kaynakta_dogrulanmadi",
+      "enlem": 36.2058,
+      "boylam": 31.4427,
+      "derinlik_km": 10.7,
+      "buyuklukler": {
+        "ML": 1.5
+      },
+      "yer": "ANTALYA KORFEZI (AKDENIZ)",
+      "cozum_niteligi": "İlksel",
+      "ham_satir": "2026.10.23 05:02:31  36.2058   31.4427       10.7      -.-  1.5  -.-   ANTALYA KORFEZI (AKDENIZ)                         İlksel"
+    },
+    "provenans": {
+      "adres": "http://www.koeri.boun.edu.tr/scripts/lst9.asp",
+      "metin_sha256": "ef145482ae346c5c78c2afff53e80dfd49b1e58a73b29c89e60b23f799cd542f",
+      "otomatik_ayristirildi": true
+    },
+    "veri_niteligi": "gercek",
+    "kaynak_incelemesi": {
+      "durum": "onaylandi",
+      "inceleyen": "Admin",
+      "zaman": "2026-11-04T09:16:12.607489+00:00",
+      "kaynak_url": "http://www.koeri.boun.edu.tr/scripts/lst9.asp#dayanak-event-fc7d9d2caf0a743e7e8d",
+      "metin_sha256": "ef145482ae346c5c78c2afff53e80dfd49b1e58a73b29c89e60b23f799cd542f",
+      "aciklama": "Kaynak/metin insan incelemesiyle havuza kabul edildi; olayın mutlak doğruluğu garantisi değildir."
+    }
+  },
+  {
+    "id": "K069",
+    "kurum": "Boğaziçi Üniversitesi KRDAE BDTİM",
+    "baslik": "Kandilli deprem kaydı · ARPACIK-FETHIYE (MUGLA)",
+    "tarih": "2026-10-23",
+    "sisteme_alinma": "2026-11-04T12:16:25",
+    "url": "http://www.koeri.boun.edu.tr/scripts/lst9.asp#dayanak-event-d1df5360dba31bb72764",
+    "metin": "Kandilli sütunları: Tarih Saat Enlem(N) Boylam(E) Derinlik(km) MD ML Mw Yer Çözüm Niteliği\n2026.10.23 02:14:16  36.8335   29.1673        4.6      -.-  0.9  -.-   ARPACIK-FETHIYE (MUGLA)                           İlksel",
+    "veri": {
+      "kayit_turu": "gerceklesen_deprem",
+      "olay_zamani": "2026.10.23 02:14:16",
+      "saat_dilimi": "kaynakta_dogrulanmadi",
+      "enlem": 36.8335,
+      "boylam": 29.1673,
+      "derinlik_km": 4.6,
+      "buyuklukler": {
+        "ML": 0.9
+      },
+      "yer": "ARPACIK-FETHIYE (MUGLA)",
+      "cozum_niteligi": "İlksel",
+      "ham_satir": "2026.10.23 02:14:16  36.8335   29.1673        4.6      -.-  0.9  -.-   ARPACIK-FETHIYE (MUGLA)                           İlksel"
+    },
+    "provenans": {
+      "adres": "http://www.koeri.boun.edu.tr/scripts/lst9.asp",
+      "metin_sha256": "75f1ac9f609b47eb5d9b2a09df98d6edf788c692e9540f756e3f7790b1c4dd4d",
+      "otomatik_ayristirildi": true
+    },
+    "veri_niteligi": "gercek",
+    "kaynak_incelemesi": {
+      "durum": "onaylandi",
+      "inceleyen": "Admin",
+      "zaman": "2026-11-04T09:16:25.788196+00:00",
+      "kaynak_url": "http://www.koeri.boun.edu.tr/scripts/lst9.asp#dayanak-event-d1df5360dba31bb72764",
+      "metin_sha256": "75f1ac9f609b47eb5d9b2a09df98d6edf788c692e9540f756e3f7790b1c4dd4d",
+      "aciklama": "Kaynak/metin insan incelemesiyle havuza kabul edildi; olayın mutlak doğruluğu garantisi değildir."
+    }
+  },
+  {
+    "id": "K070",
+    "kurum": "AFAD",
+    "baslik": "Deprem kaydı · Simav (Kütahya) · ML 1.1",
+    "tarih": "2026-10-24",
+    "sisteme_alinma": "2026-11-04T12:19:59",
+    "url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597295",
+    "metin": "AFAD tablo sütunları: Tarih(TS) | Enlem | Boylam | Derinlik(Km) | Tip | Büyüklük | Yer\n2026-10-24 20:10:59 | 39.24283 | 29.00567 | 11.4 | ML | 1.1 | Simav (Kütahya)",
+    "veri": {
+      "kayit_turu": "gerceklesen_deprem",
+      "olay_zamani": "2026-10-24 20:10:59",
+      "saat_dilimi": "Europe/Istanbul",
+      "enlem": 39.24283,
+      "boylam": 29.00567,
+      "derinlik_km": 11.4,
+      "buyukluk": 1.1,
+      "buyukluk_turu": "ML",
+      "yer": "Simav (Kütahya)",
+      "kurum_olay_id": "597295",
+      "ham_satir": "2026-10-24 20:10:59 | 39.24283 | 29.00567 | 11.4 | ML | 1.1 | Simav (Kütahya)"
+    },
+    "provenans": {
+      "adres": "https://deprem.afad.gov.tr/sondepremler",
+      "metin_sha256": "f4d1e61ea1a8745ce472b0ba7ce8b4c377458755fad75a1344299d7e365786bf",
+      "otomatik_ayristirildi": true
+    },
+    "veri_niteligi": "gercek",
+    "kaynak_incelemesi": {
+      "durum": "onaylandi",
+      "inceleyen": "Admin",
+      "zaman": "2026-11-04T09:19:59.317211+00:00",
+      "kaynak_url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597295",
+      "metin_sha256": "f4d1e61ea1a8745ce472b0ba7ce8b4c377458755fad75a1344299d7e365786bf",
+      "aciklama": "Kaynak/metin insan incelemesiyle havuza kabul edildi; olayın mutlak doğruluğu garantisi değildir."
+    }
+  },
+  {
+    "id": "K071",
+    "kurum": "AA",
+    "baslik": "30 Ekim izmir depremi",
+    "tarih": "2024-10-29",
+    "sisteme_alinma": "2026-11-04T12:29:50",
+    "url": "https://www.aa.com.tr/tr/gundem/izmirde-117-kisinin-yasamini-yitirdigi-depremin-uzerinden-4-yil-gecti/3377806",
+    "metin": "İzmir'in Seferihisar ilçesi açıklarında 30 Ekim 2020'de 6,6 büyüklüğünde deprem oldu.",
+    "veri": {
+      "kayit_turu": "kurumsal_aciklama",
+      "veri_niteligi": "gercek"
+    },
+    "provenans": {
+      "adres": "https://www.aa.com.tr/tr/gundem/izmirde-117-kisinin-yasamini-yitirdigi-depremin-uzerinden-4-yil-gecti/3377806",
+      "giris_yontemi": "elle",
+      "giren_hesap": "Admin",
+      "url_otomatik_okundu": false
+    },
+    "veri_niteligi": "gercek",
+    "kaynak_incelemesi": {
+      "durum": "onaylandi",
+      "inceleyen": "Admin",
+      "zaman": "2026-11-04T09:29:50.393504+00:00",
+      "kaynak_url": "https://www.aa.com.tr/tr/gundem/izmirde-117-kisinin-yasamini-yitirdigi-depremin-uzerinden-4-yil-gecti/3377806",
+      "metin_sha256": "6414738d9d7ebc851ba20aaf3d4763f82646620407f178bb5d135731d89e61ee",
+      "aciklama": "Kaynak/metin insan incelemesiyle havuza kabul edildi; olayın mutlak doğruluğu garantisi değildir."
+    }
+  },
+  {
+    "id": "K073",
+    "kurum": "Ntv",
+    "baslik": "4 Kasım Adana depremi",
+    "tarih": "2026-11-04",
+    "sisteme_alinma": "2026-11-04T13:02:19",
+    "url": "https://www.ntv.com.tr/turkiye/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-izmir-ve-il-il-afad-son-depremler-04-kasim-2026-1749271",
+    "metin": "4 Kasım 1.10 şiddetinde Adana'da deprem olmuştur.",
+    "veri": {
+      "kayit_turu": "kurumsal_aciklama",
+      "veri_niteligi": "gercek"
+    },
+    "provenans": {
+      "adres": "https://www.ntv.com.tr/turkiye/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-izmir-ve-il-il-afad-son-depremler-04-kasim-2026-1749271",
+      "giris_yontemi": "elle",
+      "giren_hesap": "Admin",
+      "url_otomatik_okundu": false
+    },
+    "veri_niteligi": "gercek",
+    "kaynak_incelemesi": {
+      "durum": "onaylandi",
+      "inceleyen": "Admin",
+      "zaman": "2026-11-04T10:02:19.517450+00:00",
+      "kaynak_url": "https://www.ntv.com.tr/turkiye/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-izmir-ve-il-il-afad-son-depremler-04-kasim-2026-1749271",
+      "metin_sha256": "6f90ce739dc4deb8d4649a4e7fc498009ea34d558b31dee75fe2e2f8abdf53cd",
+      "aciklama": "Kaynak/metin insan incelemesiyle havuza kabul edildi; olayın mutlak doğruluğu garantisi değildir."
+    }
+  },
+  {
+    "id": "K074",
+    "kurum": "Boğaziçi Üniversitesi KRDAE BDTİM",
+    "baslik": "Kandilli deprem kaydı · AKDENIZ",
+    "tarih": "2026-10-29",
+    "sisteme_alinma": "2026-11-04T13:03:32",
+    "url": "http://www.koeri.boun.edu.tr/scripts/lst9.asp#dayanak-event-63283b7311f92555f701",
+    "metin": "Kandilli sütunları: Tarih Saat Enlem(N) Boylam(E) Derinlik(km) MD ML Mw Yer Çözüm Niteliği\n2026.10.29 19:50:21  36.0128   31.2057        9.8      -.-  3.4  3.5   AKDENIZ                                           İlksel",
+    "veri": {
+      "kayit_turu": "gerceklesen_deprem",
+      "olay_zamani": "2026.10.29 19:50:21",
+      "saat_dilimi": "kaynakta_dogrulanmadi",
+      "enlem": 36.0128,
+      "boylam": 31.2057,
+      "derinlik_km": 9.8,
+      "buyuklukler": {
+        "ML": 3.4,
+        "Mw": 3.5
+      },
+      "yer": "AKDENIZ",
+      "cozum_niteligi": "İlksel",
+      "ham_satir": "2026.10.29 19:50:21  36.0128   31.2057        9.8      -.-  3.4  3.5   AKDENIZ                                           İlksel"
+    },
+    "provenans": {
+      "adres": "http://www.koeri.boun.edu.tr/scripts/lst9.asp",
+      "metin_sha256": "62cf5e7236d41773afa6483c579e225edd8d6df1168364f760464460a6407599",
+      "otomatik_ayristirildi": true
+    },
+    "veri_niteligi": "gercek",
+    "kaynak_incelemesi": {
+      "durum": "onaylandi",
+      "inceleyen": "Admin",
+      "zaman": "2026-11-04T10:03:32.572023+00:00",
+      "kaynak_url": "http://www.koeri.boun.edu.tr/scripts/lst9.asp#dayanak-event-63283b7311f92555f701",
+      "metin_sha256": "62cf5e7236d41773afa6483c579e225edd8d6df1168364f760464460a6407599",
+      "aciklama": "Kaynak/metin insan incelemesiyle havuza kabul edildi; olayın mutlak doğruluğu garantisi değildir."
+    }
+  },
+  {
+    "id": "K075",
+    "kurum": "Boğaziçi Üniversitesi KRDAE BDTİM",
+    "baslik": "Kandilli deprem kaydı · YUNANISTAN",
+    "tarih": "2026-10-30",
+    "sisteme_alinma": "2026-11-04T13:04:09",
+    "url": "http://www.koeri.boun.edu.tr/scripts/lst9.asp#dayanak-event-d4b7dcb747f98b0817a2",
+    "metin": "Kandilli sütunları: Tarih Saat Enlem(N) Boylam(E) Derinlik(km) MD ML Mw Yer Çözüm Niteliği\n2026.10.30 13:45:02  39.6940   24.1673       21.2      -.-  4.8  5.1   YUNANISTAN                                        İlksel",
+    "veri": {
+      "kayit_turu": "gerceklesen_deprem",
+      "olay_zamani": "2026.10.30 13:45:02",
+      "saat_dilimi": "kaynakta_dogrulanmadi",
+      "enlem": 39.694,
+      "boylam": 24.1673,
+      "derinlik_km": 21.2,
+      "buyuklukler": {
+        "ML": 4.8,
+        "Mw": 5.1
+      },
+      "yer": "YUNANISTAN",
+      "cozum_niteligi": "İlksel",
+      "ham_satir": "2026.10.30 13:45:02  39.6940   24.1673       21.2      -.-  4.8  5.1   YUNANISTAN                                        İlksel"
+    },
+    "provenans": {
+      "adres": "http://www.koeri.boun.edu.tr/scripts/lst9.asp",
+      "metin_sha256": "58220a13062e226cbae74cad94f7470e33e1ff5ef16ac6e1c14752899fa41dfc",
+      "otomatik_ayristirildi": true
+    },
+    "veri_niteligi": "gercek",
+    "kaynak_incelemesi": {
+      "durum": "onaylandi",
+      "inceleyen": "Admin",
+      "zaman": "2026-11-04T10:04:09.243276+00:00",
+      "kaynak_url": "http://www.koeri.boun.edu.tr/scripts/lst9.asp#dayanak-event-d4b7dcb747f98b0817a2",
+      "metin_sha256": "58220a13062e226cbae74cad94f7470e33e1ff5ef16ac6e1c14752899fa41dfc",
+      "aciklama": "Kaynak/metin insan incelemesiyle havuza kabul edildi; olayın mutlak doğruluğu garantisi değildir."
+    }
+  },
+  {
+    "id": "K076",
+    "kurum": "AFAD",
+    "baslik": "Deprem kaydı · Akdeniz - [190.64 km] Datça (Muğla) · ML 2.8",
+    "tarih": "2026-10-24",
+    "sisteme_alinma": "2026-11-04T13:26:38",
+    "url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597297",
+    "metin": "AFAD tablo sütunları: Tarih(TS) | Enlem | Boylam | Derinlik(Km) | Tip | Büyüklük | Yer\n2026-10-24 20:37:19 | 35.13633 | 26.557 | 6.67 | ML | 2.8 | Akdeniz - [190.64 km] Datça (Muğla)",
+    "veri": {
+      "kayit_turu": "gerceklesen_deprem",
+      "olay_zamani": "2026-10-24 20:37:19",
+      "saat_dilimi": "Europe/Istanbul",
+      "enlem": 35.13633,
+      "boylam": 26.557,
+      "derinlik_km": 6.67,
+      "buyukluk": 2.8,
+      "buyukluk_turu": "ML",
+      "yer": "Akdeniz - [190.64 km] Datça (Muğla)",
+      "kurum_olay_id": "597297",
+      "ham_satir": "2026-10-24 20:37:19 | 35.13633 | 26.557 | 6.67 | ML | 2.8 | Akdeniz - [190.64 km] Datça (Muğla)"
+    },
+    "provenans": {
+      "adres": "https://deprem.afad.gov.tr/sondepremler",
+      "metin_sha256": "aa78358e9cc1bcb13089f7713c0c039a90143c9937232c3c1eeae52a40cd0794",
+      "otomatik_ayristirildi": true
+    },
+    "veri_niteligi": "gercek",
+    "kaynak_incelemesi": {
+      "durum": "onaylandi",
+      "inceleyen": "Admin",
+      "zaman": "2026-11-04T10:26:38.875107+00:00",
+      "kaynak_url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597297",
+      "metin_sha256": "aa78358e9cc1bcb13089f7713c0c039a90143c9937232c3c1eeae52a40cd0794",
+      "aciklama": "Kaynak/metin insan incelemesiyle havuza kabul edildi; olayın mutlak doğruluğu garantisi değildir."
+    }
+  },
+  {
+    "id": "K077",
+    "kurum": "Boğaziçi Üniversitesi KRDAE BDTİM",
+    "baslik": "Kandilli deprem kaydı · TAPKIRANKALE-ELBISTAN (KAHRAMANMARAS)",
+    "tarih": "2026-10-23",
+    "sisteme_alinma": "2026-11-04T13:40:38",
+    "url": "http://www.koeri.boun.edu.tr/scripts/lst9.asp#dayanak-event-694b5b2c3488a8d10d61",
+    "metin": "Kandilli sütunları: Tarih Saat Enlem(N) Boylam(E) Derinlik(km) MD ML Mw Yer Çözüm Niteliği\n2026.10.23 05:19:08  38.0943   37.5950        4.9      -.-  0.9  -.-   TAPKIRANKALE-ELBISTAN (KAHRAMANMARAS)             İlksel",
+    "veri": {
+      "kayit_turu": "gerceklesen_deprem",
+      "olay_zamani": "2026.10.23 05:19:08",
+      "saat_dilimi": "kaynakta_dogrulanmadi",
+      "enlem": 38.0943,
+      "boylam": 37.595,
+      "derinlik_km": 4.9,
+      "buyuklukler": {
+        "ML": 0.9
+      },
+      "yer": "TAPKIRANKALE-ELBISTAN (KAHRAMANMARAS)",
+      "cozum_niteligi": "İlksel",
+      "ham_satir": "2026.10.23 05:19:08  38.0943   37.5950        4.9      -.-  0.9  -.-   TAPKIRANKALE-ELBISTAN (KAHRAMANMARAS)             İlksel"
+    },
+    "provenans": {
+      "adres": "http://www.koeri.boun.edu.tr/scripts/lst9.asp",
+      "metin_sha256": "1c460d09de00cab1670df4e22b434bda86d6ad0d1cefd9ecd1d912c148425f53",
+      "otomatik_ayristirildi": true
+    },
+    "veri_niteligi": "gercek",
+    "kaynak_incelemesi": {
+      "durum": "onaylandi",
+      "inceleyen": "Admin",
+      "zaman": "2026-11-04T10:40:38.367307+00:00",
+      "kaynak_url": "http://www.koeri.boun.edu.tr/scripts/lst9.asp#dayanak-event-694b5b2c3488a8d10d61",
+      "metin_sha256": "1c460d09de00cab1670df4e22b434bda86d6ad0d1cefd9ecd1d912c148425f53",
+      "aciklama": "Kaynak/metin insan incelemesiyle havuza kabul edildi; olayın mutlak doğruluğu garantisi değildir."
+    }
+  },
+  {
+    "id": "K078",
+    "kurum": "AFAD",
+    "baslik": "Deprem kaydı · Akçadağ (Malatya) · ML 1.2",
+    "tarih": "2026-10-24",
+    "sisteme_alinma": "2026-11-04T13:40:57",
+    "url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597294",
+    "metin": "AFAD tablo sütunları: Tarih(TS) | Enlem | Boylam | Derinlik(Km) | Tip | Büyüklük | Yer\n2026-10-24 20:01:10 | 38.28317 | 37.77233 | 14.25 | ML | 1.2 | Akçadağ (Malatya)",
+    "veri": {
+      "kayit_turu": "gerceklesen_deprem",
+      "olay_zamani": "2026-10-24 20:01:10",
+      "saat_dilimi": "Europe/Istanbul",
+      "enlem": 38.28317,
+      "boylam": 37.77233,
+      "derinlik_km": 14.25,
+      "buyukluk": 1.2,
+      "buyukluk_turu": "ML",
+      "yer": "Akçadağ (Malatya)",
+      "kurum_olay_id": "597294",
+      "ham_satir": "2026-10-24 20:01:10 | 38.28317 | 37.77233 | 14.25 | ML | 1.2 | Akçadağ (Malatya)"
+    },
+    "provenans": {
+      "adres": "https://deprem.afad.gov.tr/sondepremler",
+      "metin_sha256": "c9cef88b5db6b132657d9ef9de7eec3ee5d1a9a3daad6a6615ad915bb79a93eb",
+      "otomatik_ayristirildi": true
+    },
+    "veri_niteligi": "gercek",
+    "kaynak_incelemesi": {
+      "durum": "onaylandi",
+      "inceleyen": "Admin",
+      "zaman": "2026-11-04T10:40:57.226923+00:00",
+      "kaynak_url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597294",
+      "metin_sha256": "c9cef88b5db6b132657d9ef9de7eec3ee5d1a9a3daad6a6615ad915bb79a93eb",
+      "aciklama": "Kaynak/metin insan incelemesiyle havuza kabul edildi; olayın mutlak doğruluğu garantisi değildir."
+    }
+  },
+  {
+    "id": "K079",
+    "kurum": "AFAD",
+    "baslik": "Deprem kaydı · Sultandağı (Afyonkarahisar) · ML 1.0",
+    "tarih": "2026-10-24",
+    "sisteme_alinma": "2026-11-04T13:42:53",
+    "url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597290",
+    "metin": "AFAD tablo sütunları: Tarih(TS) | Enlem | Boylam | Derinlik(Km) | Tip | Büyüklük | Yer\n2026-10-24 18:43:34 | 38.41533 | 31.223 | 6.88 | ML | 1.0 | Sultandağı (Afyonkarahisar)",
+    "veri": {
+      "kayit_turu": "gerceklesen_deprem",
+      "olay_zamani": "2026-10-24 18:43:34",
+      "saat_dilimi": "Europe/Istanbul",
+      "enlem": 38.41533,
+      "boylam": 31.223,
+      "derinlik_km": 6.88,
+      "buyukluk": 1.0,
+      "buyukluk_turu": "ML",
+      "yer": "Sultandağı (Afyonkarahisar)",
+      "kurum_olay_id": "597290",
+      "ham_satir": "2026-10-24 18:43:34 | 38.41533 | 31.223 | 6.88 | ML | 1.0 | Sultandağı (Afyonkarahisar)"
+    },
+    "provenans": {
+      "adres": "https://deprem.afad.gov.tr/sondepremler",
+      "metin_sha256": "7b746864648d7522e033df8af185d32f4a6a7a8993e2a0d7dc0163586ddedec9",
+      "otomatik_ayristirildi": true
+    },
+    "veri_niteligi": "gercek",
+    "kaynak_incelemesi": {
+      "durum": "onaylandi",
+      "inceleyen": "Admin",
+      "zaman": "2026-11-04T10:42:53.091735+00:00",
+      "kaynak_url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597290",
+      "metin_sha256": "7b746864648d7522e033df8af185d32f4a6a7a8993e2a0d7dc0163586ddedec9",
+      "aciklama": "Kaynak/metin insan incelemesiyle havuza kabul edildi; olayın mutlak doğruluğu garantisi değildir."
+    }
+  },
+  {
+    "id": "K080",
+    "kurum": "AFAD",
+    "baslik": "Deprem kaydı · Honaz (Denizli) · ML 1.1",
+    "tarih": "2026-10-24",
+    "sisteme_alinma": "2026-11-04T14:03:37",
+    "url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597273",
+    "metin": "AFAD tablo sütunları: Tarih(TS) | Enlem | Boylam | Derinlik(Km) | Tip | Büyüklük | Yer\n2026-10-24 14:03:32 | 37.8875 | 29.32317 | 7.07 | ML | 1.1 | Honaz (Denizli)",
+    "veri": {
+      "kayit_turu": "gerceklesen_deprem",
+      "olay_zamani": "2026-10-24 14:03:32",
+      "saat_dilimi": "Europe/Istanbul",
+      "enlem": 37.8875,
+      "boylam": 29.32317,
+      "derinlik_km": 7.07,
+      "buyukluk": 1.1,
+      "buyukluk_turu": "ML",
+      "yer": "Honaz (Denizli)",
+      "kurum_olay_id": "597273",
+      "ham_satir": "2026-10-24 14:03:32 | 37.8875 | 29.32317 | 7.07 | ML | 1.1 | Honaz (Denizli)"
+    },
+    "provenans": {
+      "adres": "https://deprem.afad.gov.tr/sondepremler",
+      "metin_sha256": "e054a7e8e253e65c6882d993fba28bdac0aba4f18c7be910c22f682c16123c26",
+      "otomatik_ayristirildi": true
+    },
+    "veri_niteligi": "gercek",
+    "kaynak_incelemesi": {
+      "durum": "onaylandi",
+      "inceleyen": "Admin",
+      "zaman": "2026-11-04T11:03:37.103886+00:00",
+      "kaynak_url": "https://deprem.afad.gov.tr/sondepremler#dayanak-event-597273",
+      "metin_sha256": "e054a7e8e253e65c6882d993fba28bdac0aba4f18c7be910c22f682c16123c26",
+      "aciklama": "Kaynak/metin insan incelemesiyle havuza kabul edildi; olayın mutlak doğruluğu garantisi değildir."
+    }
+  },
+  {
+    "id": "K081",
+    "kurum": "Boğaziçi Üniversitesi KRDAE BDTİM",
+    "baslik": "Kandilli deprem kaydı · SAHINYURDU-GEMLIK (BURSA)",
+    "tarih": "2026-10-23",
+    "sisteme_alinma": "2026-11-07T17:37:02",
+    "url": "http://www.koeri.boun.edu.tr/scripts/lst9.asp#dayanak-event-672fb5fa4100f0d0b7ae",
+    "metin": "Kandilli sütunları: Tarih Saat Enlem(N) Boylam(E) Derinlik(km) MD ML Mw Yer Çözüm Niteliği\n2026.10.23 03:43:21  40.4883   29.1787        8.5      -.-  1.8  -.-   SAHINYURDU-GEMLIK (BURSA)                         İlksel",
+    "veri": {
+      "kayit_turu": "gerceklesen_deprem",
+      "olay_zamani": "2026.10.23 03:43:21",
+      "saat_dilimi": "kaynakta_dogrulanmadi",
+      "enlem": 40.4883,
+      "boylam": 29.1787,
+      "derinlik_km": 8.5,
+      "buyuklukler": {
+        "ML": 1.8
+      },
+      "yer": "SAHINYURDU-GEMLIK (BURSA)",
+      "cozum_niteligi": "İlksel",
+      "ham_satir": "2026.10.23 03:43:21  40.4883   29.1787        8.5      -.-  1.8  -.-   SAHINYURDU-GEMLIK (BURSA)                         İlksel"
+    },
+    "provenans": {
+      "adres": "http://www.koeri.boun.edu.tr/scripts/lst9.asp",
+      "metin_sha256": "e844a03dca43c7bced9b422f5bd689578f1b263602aa1078fe38fff1ff693f0b",
+      "otomatik_ayristirildi": true
+    },
+    "veri_niteligi": "gercek",
+    "kaynak_incelemesi": {
+      "durum": "onaylandi",
+      "inceleyen": "Admin",
+      "zaman": "2026-11-07T14:37:02.891174+00:00",
+      "kaynak_url": "http://www.koeri.boun.edu.tr/scripts/lst9.asp#dayanak-event-672fb5fa4100f0d0b7ae",
+      "metin_sha256": "e844a03dca43c7bced9b422f5bd689578f1b263602aa1078fe38fff1ff693f0b",
+      "aciklama": "Kaynak/metin insan incelemesiyle havuza kabul edildi; olayın mutlak doğruluğu garantisi değildir."
+    }
+  },
+  {
+    "id": "K082",
+    "kurum": "Boğaziçi Üniversitesi KRDAE BDTİM",
+    "baslik": "Kandilli deprem kaydı · SULTANIYE-SELCUK (IZMIR)",
+    "tarih": "2026-10-23",
+    "sisteme_alinma": "2026-11-07T17:37:29",
+    "url": "http://www.koeri.boun.edu.tr/scripts/lst9.asp#dayanak-event-a22b368152c225682524",
+    "metin": "Kandilli sütunları: Tarih Saat Enlem(N) Boylam(E) Derinlik(km) MD ML Mw Yer Çözüm Niteliği\n2026.10.23 02:01:14  37.8758   27.3225        5.5      -.-  1.3  -.-   SULTANIYE-SELCUK (IZMIR)                          İlksel",
+    "veri": {
+      "kayit_turu": "gerceklesen_deprem",
+      "olay_zamani": "2026.10.23 02:01:14",
+      "saat_dilimi": "kaynakta_dogrulanmadi",
+      "enlem": 37.8758,
+      "boylam": 27.3225,
+      "derinlik_km": 5.5,
+      "buyuklukler": {
+        "ML": 1.3
+      },
+      "yer": "SULTANIYE-SELCUK (IZMIR)",
+      "cozum_niteligi": "İlksel",
+      "ham_satir": "2026.10.23 02:01:14  37.8758   27.3225        5.5      -.-  1.3  -.-   SULTANIYE-SELCUK (IZMIR)                          İlksel"
+    },
+    "provenans": {
+      "adres": "http://www.koeri.boun.edu.tr/scripts/lst9.asp",
+      "metin_sha256": "0116d671ac7f8fc42576f5b1175b41c3b405e168798130e309feaa1087305b08",
+      "otomatik_ayristirildi": true
+    },
+    "veri_niteligi": "gercek",
+    "kaynak_incelemesi": {
+      "durum": "onaylandi",
+      "inceleyen": "Admin",
+      "zaman": "2026-11-07T14:37:29.624404+00:00",
+      "kaynak_url": "http://www.koeri.boun.edu.tr/scripts/lst9.asp#dayanak-event-a22b368152c225682524",
+      "metin_sha256": "0116d671ac7f8fc42576f5b1175b41c3b405e168798130e309feaa1087305b08",
+      "aciklama": "Kaynak/metin insan incelemesiyle havuza kabul edildi; olayın mutlak doğruluğu garantisi değildir."
+    }
+  }
+]
