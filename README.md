@@ -144,12 +144,6 @@ export ANTHROPIC_API_KEY=<anahtarınız>
 
 ---
 
-## 🖼️ Ekran görüntüleri
-
-| | |
-|---|---|
-| ![Ana ekran](docs/01_ana_ekran.jpg) | ![Örtüşüyor](docs/02_ortusuyor.jpg) |
-| ![Çelişiyor](docs/03_celisiyor.jpg) | ![Kaynak yok](docs/04_kaynak_yok.jpg) |
 
 ## ⚠️ Kaynak girerken uyulacak kurallar
 
