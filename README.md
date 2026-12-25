@@ -199,8 +199,6 @@ Yorumlarken şunları göz önünde bulundurun:
 * **Her yanlış onay sonradan düzeltilmiştir**, ama düzeltmelerin kendisi taze bir kümede ölçülmemiştir. Son iki düzeltme (şiddet niteleyicisi ve göreli zaman denetimi) tarafsız ölçülmedi.
 * Ölçüm yalnızca o günkü onaylı havuz, o iddia kümesi ve seçilen modelle geçerlidir.
 
-Ayrıntılı kronoloji, her düzeltmenin gerekçesi ve etiket kararları için: **[docs/OLCUM_RAPORU.md](docs/OLCUM_RAPORU.md)**.
-
 ---
 
 ## 🔒 Güvenlik ve gizlilik
